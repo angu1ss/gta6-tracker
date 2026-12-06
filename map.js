@@ -1,4 +1,4 @@
-/* Leonida v5.1 — Canvas renderer, local GTADB Day tiles and community layers. */
+/* Leonida v5.2 — high-detail 2D map, offline package, approximate road routing. */
 (()=>{'use strict';
 const G=JSON.parse($('mapGeometry').textContent), LAND=new Path2D(G.land), ROADS=new Path2D(G.roads), canvas=$('mapCanvas'), ctx=canvas.getContext('2d');
 const TYPES={shops:['Магазины','#67d9b4','М'],weapons:['Оружие','#f3c76e','О'],cards:['Карточки','#b5a4ff','К'],secrets:['Секреты','#ed9cc7','С'],vehicles:['Транспорт','#7dc0fb','Т'],manual:['Личные метки','#e9eef8','Л']};
@@ -25,6 +25,51 @@ function initBase(){try{const v=localStorage.getItem(BASE_PREF);if(THEMES.includ
 
 const S={cx:408,cy:489,scale:1,w:0,h:0,dpr:1,ready:false,mode:'',start:null,selected:null,cluster:null,page:0,tab:'mapped',rows:[],visible:[],pins:[],route:[],routeOmitted:0,hits:[],pinDraft:null,frame:0};
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+let roadWorker=null,roadSignature='',roadJob=0,roadPending=false,roadResult=null;
+function routePoints(){return [...(S.start?[[S.start.x,S.start.y]]:[]),...S.route.map(v=>[v.p.x,v.p.y])]}
+function updateRoadState(){
+  const points=routePoints(),key=JSON.stringify(points.slice(0,21))+'|'+$('mapRouteMode').value;
+  if(key!==roadSignature){
+    roadSignature=key;roadResult=null;roadJob++;
+    if(roadPending){roadWorker?.terminate();roadWorker=null;roadPending=false}
+    $('mapRoadStatus').textContent='Маршрут по дорогам ещё не рассчитан.';
+  }
+  $('mapRoadRoute').disabled=points.length<2||$('mapRouteMode').value==='off'||roadPending;
+  $('mapRoadClear').disabled=!roadResult&&!roadPending;
+}
+function resetRoad(){
+  roadJob++;roadResult=null;
+  if(roadPending){roadWorker?.terminate();roadWorker=null;roadPending=false}
+  $('mapRoadStatus').textContent='Маршрут по дорогам ещё не рассчитан.';
+  updateRoadState();schedule();
+}
+function calculateRoad(){
+  const points=routePoints(),id=++roadJob;
+  if(points.length<2)return;
+  roadPending=true;roadResult=null;updateRoadState();schedule();
+  $('mapRoadStatus').textContent='Загрузка графа и расчёт маршрута…';
+  try{
+    if(!roadWorker)roadWorker=new Worker('./route-worker.js');
+    roadWorker.onerror=()=>{
+      if(id!==roadJob)return;
+      roadWorker.terminate();roadWorker=null;roadPending=false;updateRoadState();
+      $('mapRoadStatus').textContent='Не удалось запустить расчёт. Проверь сеть или офлайн-пакет.';schedule();
+    };
+    roadWorker.onmessage=e=>{
+      const result=e.data;
+      if(result.id!==roadJob)return;
+      roadPending=false;
+      if(result.error){roadResult=null;$('mapRoadStatus').textContent='Граф недоступен. Проверь сеть или офлайн-пакет.';updateRoadState();schedule();return}
+      roadResult=result;
+      const ok=result.legs.filter(l=>l.ok),unresolved=result.legs.length-ok.length,extra=Math.max(0,points.length-21);
+      const meters=ok.reduce((n,l)=>n+l.meters,0),connectors=ok.reduce((n,l)=>n+l.connectorMeters,0);
+      $('mapRoadStatus').textContent=ok.length+' из '+(points.length-1)+' участков по дорогам · '+lengthText(meters)+' по сети'+(connectors?' + '+lengthText(connectors)+' до точек':'')+(unresolved?' · '+unresolved+' без связного пути':'')+(extra?' · '+extra+' сверх лимита 20':'')+'. Оценка по фанатской сети.';
+      updateRoadState();schedule();
+    };
+    roadWorker.postMessage({id,points:points.slice(0,21)});
+  }catch(e){roadPending=false;updateRoadState();$('mapRoadStatus').textContent='Расчёт недоступен в этом браузере.'}
+}
+
 function gameToMap(x,y){return [(x+16384)/32,(16384-y)/32]}
 function mapToGame(u,v){return [Math.round((u-512)*32),Math.round((512-v)*32)]}
 function project(x,y){const [u,v]=gameToMap(x,y);return [(u-S.cx)*S.scale+S.w/2,(v-S.cy)*S.scale+S.h/2]}
@@ -39,13 +84,13 @@ function layers(){return new Set([...document.querySelectorAll('#mapLayerList in
 function filterRows(rows){const active=layers(),query=normalize($('mapSearch').value),region=$('mapRegion').value,st=$('mapStatus').value;return rows.filter(r=>active.has(r.type)&&(region==='all'||String(r.region)===region)&&(st==='all'||r.done===(st==='done'))&&(!$('mapQueueOnly').checked||plQueued(r.type,r.c.id))&&(!$('mapAvailable').checked||!r.locked)&&(!query||normalize([r.c.name,r.c.id,r.c.area,r.c.hint,r.c.note,PL_REGION[r.region],TYPES[r.type][0]].join(' ')).includes(query)))}
 function pointsFor(r){const p=r.p;return [...(p?[{r,p,alt:false}]:[]),...($('mapAlternatives').checked?r.all.filter(a=>a.key!==p?.key).map(p=>({r,p,alt:true})):[])]}
 function updateData(){S.rows=mapRows();S.visible=filterRows(S.rows);S.pins=S.visible.flatMap(pointsFor);const n=S.rows.filter(r=>r.p).length;$('mapCoverage').textContent=`${n} / ${S.rows.length}`;for(const type of Object.keys(TYPES)){const a=S.rows.filter(r=>r.type===type);$('mapCount-'+type).textContent=`${a.filter(r=>r.p).length}/${a.length}`}computeRoute()}
-function computeRoute(){let r=[],omitted=0;const mode=$('mapRouteMode').value;if(mode==='queue'){for(const q of db.planner.queue){const row=S.rows.find(x=>x.type===q.type&&x.c.id===q.id);if(!row||plDone(q,row.c))continue;if(!row.p){omitted++;continue}r.push({r:row,p:row.p})}}else if(mode==='near'&&S.start){let a=S.visible.filter(x=>x.p&&!x.done).map(r=>({r,p:r.p}));let at=S.start;for(let i=0;i<20&&a.length;i++){a.sort((x,y)=>dist(x.p,at)-dist(y.p,at));const next=a.shift();r.push(next);at=next.p}omitted=S.visible.filter(x=>!x.done&&!x.p).length}S.route=r;S.routeOmitted=omitted;let d=0,prev=S.start;for(const {p}of r){if(prev)d+=dist(prev,p);prev=p}$('mapRouteSummary').textContent=mode==='off'?'Маршрут скрыт.':mode==='near'&&!S.start?'Нажми «Задать старт» или «Отсюда» в карточке.':`${r.length} остановок · ${lengthText(d)} по прямой${omitted?' · без основной точки: '+omitted:''}`+(mode==='queue'?' · все незакрытые задачи очереди':'');const el=$('mapRouteList');el.replaceChildren();if(!r.length)el.append(node('p','Нет целей с основной точкой.','mini'));r.forEach((v,i)=>{const a=node('div',null,'map-route-entry');a.append(node('span',`${i+1}. ${v.r.c.name}`),btn('↗',()=>focusItem(v.r.type,v.r.c.id,v.p.key,true)));el.append(a)});$('mapRouteFit').disabled=!r.length;$('mapClearStart').disabled=!S.start}
+function computeRoute(){let r=[],omitted=0;const mode=$('mapRouteMode').value;if(mode==='queue'){for(const q of db.planner.queue){const row=S.rows.find(x=>x.type===q.type&&x.c.id===q.id);if(!row||plDone(q,row.c))continue;if(!row.p){omitted++;continue}r.push({r:row,p:row.p})}}else if(mode==='near'&&S.start){let a=S.visible.filter(x=>x.p&&!x.done).map(r=>({r,p:r.p}));let at=S.start;for(let i=0;i<20&&a.length;i++){a.sort((x,y)=>dist(x.p,at)-dist(y.p,at));const next=a.shift();r.push(next);at=next.p}omitted=S.visible.filter(x=>!x.done&&!x.p).length}S.route=r;S.routeOmitted=omitted;updateRoadState();let d=0,prev=S.start;for(const {p}of r){if(prev)d+=dist(prev,p);prev=p}$('mapRouteSummary').textContent=mode==='off'?'Маршрут скрыт.':mode==='near'&&!S.start?'Нажми «Задать старт» или «Отсюда» в карточке.':`${r.length} остановок · ${lengthText(d)} по прямой${omitted?' · без основной точки: '+omitted:''}`+(mode==='queue'?' · все незакрытые задачи очереди':'');const el=$('mapRouteList');el.replaceChildren();if(!r.length)el.append(node('p','Нет целей с основной точкой.','mini'));r.forEach((v,i)=>{const a=node('div',null,'map-route-entry');a.append(node('span',`${i+1}. ${v.r.c.name}`),btn('↗',()=>focusItem(v.r.type,v.r.c.id,v.p.key,true)));el.append(a)});$('mapRouteFit').disabled=!r.length;$('mapClearStart').disabled=!S.start}
 function resize(){if(currentPanel!=='map')return;const w=Math.round(canvas.clientWidth),h=Math.round(canvas.clientHeight);if(w<1||h<1)return;const dpr=Math.min(window.devicePixelRatio||1,2);if(S.w!==w||S.h!==h||S.dpr!==dpr){S.w=w;S.h=h;S.dpr=dpr;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);if(!S.ready){S.ready=true;fitWorld()}}schedule()}
 function schedule(){if(!S.frame&&currentPanel==='map')S.frame=requestAnimationFrame(()=>{S.frame=0;draw()})}
 function fitBounds(ps){if(!ps.length){toast('Нет точек для масштаба');return}const uv=ps.map(p=>gameToMap(p.x,p.y)),xs=uv.map(a=>a[0]),ys=uv.map(a=>a[1]);let loX=Math.min(...xs),hiX=Math.max(...xs),loY=Math.min(...ys),hiY=Math.max(...ys);S.cx=(loX+hiX)/2;S.cy=(loY+hiY)/2;S.scale=clamp(Math.min((S.w-58)/Math.max(hiX-loX,12),(S.h-58)/Math.max(hiY-loY,12)),.35,24);schedule()}
 function fitWorld(){const game=$('mapBase').value==='game';S.cx=game?404:410;S.cy=game?484:490;S.scale=clamp(Math.min(Math.max(100,S.w-35)/(game?536:425),Math.max(100,S.h-35)/(game?696:605)),.25,4);schedule()}
-function zoom(f,x=S.w/2,y=S.h/2){const u=S.cx+(x-S.w/2)/S.scale,v=S.cy+(y-S.h/2)/S.scale;S.scale=clamp(S.scale*f,.35,64);S.cx=clamp(u-(x-S.w/2)/S.scale,0,1024);S.cy=clamp(v-(y-S.h/2)/S.scale,0,1024);schedule()}
-function setView(p,scale=10){const [u,v]=gameToMap(p.x,p.y);S.cx=u;S.cy=v;S.scale=clamp(Math.max(S.scale,scale),.35,64);schedule()}
+function zoom(f,x=S.w/2,y=S.h/2){const u=S.cx+(x-S.w/2)/S.scale,v=S.cy+(y-S.h/2)/S.scale;S.scale=clamp(S.scale*f,.25,128);S.cx=clamp(u-(x-S.w/2)/S.scale,0,1024);S.cy=clamp(v-(y-S.h/2)/S.scale,0,1024);schedule()}
+function setView(p,scale=10){const [u,v]=gameToMap(p.x,p.y);S.cx=u;S.cy=v;S.scale=clamp(Math.max(S.scale,scale),.25,128);schedule()}
 function tileGet(theme,z,y,x){
   const key=theme+'/'+z+'/'+y+'/'+x;let e=TILES.get(key);
   if(e&&e.state==='error'&&Date.now()-e.failedAt>30000){TILES.delete(key);e=null}
@@ -94,7 +139,24 @@ function drawBase(){
     for(const [n,u,v]of G.labels){const x=(u-S.cx)*S.scale+S.w/2,y=(v-S.cy)*S.scale+S.h/2;if(x>=0&&x<=S.w&&y>=0&&y<=S.h){ctx.strokeStyle='#172630';ctx.lineWidth=3;ctx.strokeText(n,x,y);ctx.fillStyle='#d2e0d9';ctx.fillText(n,x,y)}}
   }
 }
-function drawRoute(){if(!$('mapShowRoute').checked||$('mapRouteMode').value==='off')return;const pts=S.route.map(x=>project(x.p.x,x.p.y));if(S.start)pts.unshift(project(S.start.x,S.start.y));if(pts.length>1){ctx.save();ctx.strokeStyle='#f0f3ff';ctx.lineWidth=2;ctx.setLineDash([6,5]);ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();ctx.restore()}if(S.start){const [x,y]=project(S.start.x,S.start.y);ctx.fillStyle='#fff';ctx.strokeStyle='#25364b';ctx.lineWidth=2;ctx.beginPath();ctx.rect(x-6,y-6,12,12);ctx.fill();ctx.stroke()} }
+function drawRoute(){
+  if(!$('mapShowRoute').checked||$('mapRouteMode').value==='off')return;
+  const points=routePoints();
+  function line(ps,color,dash,width=2){
+    if(ps.length<2)return;
+    ctx.save();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineJoin='round';ctx.lineCap='round';ctx.setLineDash(dash);ctx.beginPath();
+    ps.forEach((p,i)=>{const [x,y]=project(p[0],p[1]);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke();ctx.restore();
+  }
+  for(let i=1;i<points.length;i++){
+    const r=roadResult?.legs[i-1];
+    if(r?.ok&&r.points?.length){
+      line([points[i-1],r.points[0]],'#f6cb83',[4,4]);
+      line(r.points,'#1c3039',[],6);line(r.points,'#7de3d5',[],3);
+      line([r.points[r.points.length-1],points[i]],'#f6cb83',[4,4]);
+    }else line([points[i-1],points[i]],roadResult?'#f6cb83':'#f0f3ff',[6,5]);
+  }
+  if(S.start){const [x,y]=project(S.start.x,S.start.y);ctx.fillStyle='#fff';ctx.strokeStyle='#25364b';ctx.lineWidth=2;ctx.beginPath();ctx.rect(x-6,y-6,12,12);ctx.fill();ctx.stroke()}
+}
 function draw(){if(currentPanel!=='map'||!S.w)return;drawBase();drawRoute();const groups=new Map(),selected=S.selected,drawPins=[...S.pins];
 if($('mapShowRoute').checked&&$('mapRouteMode').value!=='off')for(const v of S.route){if(!drawPins.some(p=>p.r.type===v.r.type&&p.r.c.id===v.r.c.id&&p.p.key===v.p.key))drawPins.push({...v,alt:false})}
 if(selected){const r=S.rows.find(x=>x.type===selected.type&&x.c.id===selected.id),p=r&&selectedPoint(r.type,r.c,selected.key);if(p&&!drawPins.some(v=>v.r.type===r.type&&v.r.c.id===r.c.id&&v.p.key===p.key))drawPins.push({r,p,alt:p.key!==r.p?.key})}
@@ -117,7 +179,7 @@ canvas.addEventListener('pointermove',e=>{const p=local(e),[gx,gy]=unproject(p.x
 canvas.addEventListener('pointerup',e=>{const p=local(e),tap=pointers.size===1&&!moved;pointers.delete(e.pointerId);gesture=null;if(tap)mapClick(p.x,p.y)});canvas.addEventListener('pointercancel',e=>{pointers.delete(e.pointerId);moved=true;gesture=null});canvas.addEventListener('wheel',e=>{e.preventDefault();const p=local(e);zoom(Math.exp(clamp(-e.deltaY*.002,-.5,.5)),p.x,p.y)},{passive:false});canvas.addEventListener('keydown',e=>{let dx=0,dy=0;if(e.key==='ArrowLeft')dx=-55;if(e.key==='ArrowRight')dx=55;if(e.key==='ArrowUp')dy=-55;if(e.key==='ArrowDown')dy=55;if(dx||dy){e.preventDefault();S.cx=clamp(S.cx+dx/S.scale,0,1024);S.cy=clamp(S.cy+dy/S.scale,0,1024);schedule()}else if(['+','=','-'].includes(e.key)){e.preventDefault();zoom(e.key==='-'?1/1.5:1.5)}});
 for(const [type,[label,color]]of Object.entries(TYPES)){const el=node('label',null,'map-layer'),input=node('input');input.type='checkbox';input.value=type;input.checked=true;input.addEventListener('change',()=>{S.page=0;refreshMap()});el.append(input,dot(type),node('span',label),node('small','—'));el.lastChild.id='mapCount-'+type;$('mapLayerList').append(el)}
 PL_REGION.forEach((name,i)=>{addOption($('mapRegion'),String(i),name);addOption($('mapPinRegion'),String(i),name)});
-for(const id of ['mapSearch','mapRegion','mapStatus','mapAlternatives','mapQueueOnly','mapAvailable','mapShopGoal','mapVehicleGoal','mapRouteMode','mapViewport'])$(id).addEventListener(id==='mapSearch'?'input':'change',()=>{S.page=0;refreshMap()});initBase();$('mapBase').onchange=()=>{try{localStorage.setItem(BASE_PREF,$('mapBase').value)}catch{}updateBaseUI();clearTileErrors();if($('mapBase').value==='game')readGameManifest(true);schedule()};$('mapTileToggle').onclick=()=>{$('mapBase').value=THEMES[(THEMES.indexOf($('mapBase').value)+1)%THEMES.length];$('mapBase').dispatchEvent(new Event('change'))};window.addEventListener('online',()=>{clearTileErrors();if($('mapBase').value==='game')readGameManifest(true);schedule()});$('mapShowRoute').onchange=schedule;$('mapAllLayers').onclick=()=>{document.querySelectorAll('#mapLayerList input').forEach(e=>e.checked=true);S.page=0;refreshMap()};$('mapNoLayers').onclick=()=>{document.querySelectorAll('#mapLayerList input').forEach(e=>e.checked=false);S.page=0;refreshMap()};$('mapFit').onclick=fitWorld;$('mapFitFiltered').onclick=()=>fitBounds(S.pins.map(x=>x.p));$('mapRouteFit').onclick=()=>fitBounds([...S.route.map(x=>x.p),...(S.start?[S.start]:[])]);$('mapZoomIn').onclick=()=>zoom(1.6);$('mapZoomOut').onclick=()=>zoom(1/1.6);$('mapAddPin').onclick=()=>setMode('pin');$('mapStart').onclick=()=>setMode('start');$('mapClearStart').onclick=()=>{S.start=null;refreshMap()};$('mapListMapped').onclick=()=>{S.tab='mapped';S.page=0;renderList()};$('mapListMissing').onclick=()=>{S.tab='missing';S.page=0;renderList()};$('mapListPrev').onclick=()=>{S.page--;renderList()};$('mapListNext').onclick=()=>{S.page++;renderList()};$('mapBackup').onclick=()=>$('export').click();$('mapRestore').onclick=()=>$('import').click();$('mapPinCancel').onclick=()=>$('mapPinDialog').close();$('mapPinForm').onsubmit=e=>{e.preventDefault();const p=S.pinDraft,name=$('mapPinName').value.trim();if(!name||!p||!coordOk([p.x,p.y]))return;if(db.planner.manual.length>=1000){toast('Лимит личных задач: 1000');return}const c={id:'manual-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),name,region:Number($('mapPinRegion').value),note:$('mapPinNote').value.trim(),url:'',cost:null,done:false};db.planner.manual.push(c);db.geo.overrides[c.id]={point:{key:'manual',...p,source:'manual',sourceName:c.name,area:PL_REGION[c.region],quality:'manual',note:'Личная метка',url:''}};if($('mapPinQueue').checked)db.planner.queue.push(plRef('manual',c));save();$('mapPinDialog').close();$('mapSearch').value='';$('mapRegion').value='all';$('mapStatus').value='all';$('mapQueueOnly').checked=false;document.querySelector('#mapLayerList input[value=manual]').checked=true;refreshMap();focusItem('manual',c.id,'manual',false);toast('Личная метка сохранена')};
+for(const id of ['mapSearch','mapRegion','mapStatus','mapAlternatives','mapQueueOnly','mapAvailable','mapShopGoal','mapVehicleGoal','mapRouteMode','mapViewport'])$(id).addEventListener(id==='mapSearch'?'input':'change',()=>{S.page=0;refreshMap()});initBase();$('mapBase').onchange=()=>{try{localStorage.setItem(BASE_PREF,$('mapBase').value)}catch{}updateBaseUI();clearTileErrors();if($('mapBase').value==='game')readGameManifest(true);schedule()};$('mapTileToggle').onclick=()=>{$('mapBase').value=THEMES[(THEMES.indexOf($('mapBase').value)+1)%THEMES.length];$('mapBase').dispatchEvent(new Event('change'))};window.addEventListener('online',()=>{clearTileErrors();if($('mapBase').value==='game')readGameManifest(true);schedule()});$('mapRoadRoute').onclick=calculateRoad;$('mapRoadClear').onclick=resetRoad;$('mapShowRoute').onchange=schedule;$('mapAllLayers').onclick=()=>{document.querySelectorAll('#mapLayerList input').forEach(e=>e.checked=true);S.page=0;refreshMap()};$('mapNoLayers').onclick=()=>{document.querySelectorAll('#mapLayerList input').forEach(e=>e.checked=false);S.page=0;refreshMap()};$('mapFit').onclick=fitWorld;$('mapFitFiltered').onclick=()=>fitBounds(S.pins.map(x=>x.p));$('mapRouteFit').onclick=()=>fitBounds([...S.route.map(x=>x.p),...(S.start?[S.start]:[])]);$('mapZoomIn').onclick=()=>zoom(1.6);$('mapZoomOut').onclick=()=>zoom(1/1.6);$('mapAddPin').onclick=()=>setMode('pin');$('mapStart').onclick=()=>setMode('start');$('mapClearStart').onclick=()=>{S.start=null;refreshMap()};$('mapListMapped').onclick=()=>{S.tab='mapped';S.page=0;renderList()};$('mapListMissing').onclick=()=>{S.tab='missing';S.page=0;renderList()};$('mapListPrev').onclick=()=>{S.page--;renderList()};$('mapListNext').onclick=()=>{S.page++;renderList()};$('mapBackup').onclick=()=>$('export').click();$('mapRestore').onclick=()=>$('import').click();$('mapPinCancel').onclick=()=>$('mapPinDialog').close();$('mapPinForm').onsubmit=e=>{e.preventDefault();const p=S.pinDraft,name=$('mapPinName').value.trim();if(!name||!p||!coordOk([p.x,p.y]))return;if(db.planner.manual.length>=1000){toast('Лимит личных задач: 1000');return}const c={id:'manual-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),name,region:Number($('mapPinRegion').value),note:$('mapPinNote').value.trim(),url:'',cost:null,done:false};db.planner.manual.push(c);db.geo.overrides[c.id]={point:{key:'manual',...p,source:'manual',sourceName:c.name,area:PL_REGION[c.region],quality:'manual',note:'Личная метка',url:''}};if($('mapPinQueue').checked)db.planner.queue.push(plRef('manual',c));save();$('mapPinDialog').close();$('mapSearch').value='';$('mapRegion').value='all';$('mapStatus').value='all';$('mapQueueOnly').checked=false;document.querySelector('#mapLayerList input[value=manual]').checked=true;refreshMap();focusItem('manual',c.id,'manual',false);toast('Личная метка сохранена')};
 function full(yes){const el=$('mapViewportBox').closest('.map-stage');el.classList.toggle('is-full',yes);document.body.classList.toggle('map-full-open',yes);$('mapFull').textContent=yes?'Свернуть':'Развернуть';requestAnimationFrame(resize)}$('mapFull').onclick=()=>full(!$('mapViewportBox').closest('.map-stage').classList.contains('is-full'));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&currentPanel==='map'){if(S.mode)setMode('');else full(false)}});
 const prevShow=showPanel;showPanel=function(panel,scroll=true){$('mapPanel').classList.toggle('hidden',panel!=='map');if(panel!=='map'){if(S.mode)setMode('');full(false);prevShow(panel,scroll);return}currentPanel='map';for(const id of ['plannerPanel','shopPanel','collectionPanel','secretPanel','vehiclePanel','geoPanel'])$(id).classList.add('hidden');document.querySelectorAll('[data-panel]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.panel==='map')));resizeOffsets();refreshMap();if(scroll)window.scrollTo(0,0);requestAnimationFrame(resize)};
 function openFrom(type,c){$('mapSearch').value=c.name;$('mapRegion').value='all';$('mapStatus').value='all';$('mapQueueOnly').checked=false;$('mapAvailable').checked=false;document.querySelector(`#mapLayerList input[value=${type}]`).checked=true;S.page=0;showPanel('map');const p=geoSelected(type,c);if(!p&&geoPositions(type,c).length){$('mapAlternatives').checked=true;refreshMap()}focusItem(type,c.id,p?.key||null,true);if(!p)toast('Основная точка ещё не выбрана')}

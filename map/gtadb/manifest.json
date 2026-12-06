@@ -4,8 +4,8 @@
   "sourceCommit": "7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1",
   "tileSet": "day",
   "tileSize": 256,
-  "maxNativeZoom": 5,
-  "tileCount": 7840,
+  "maxNativeZoom": 6,
+  "tileCount": 31022,
   "ranges": [
     [
       0,
@@ -42,6 +42,12 @@
       17,
       83,
       103
+    ],
+    [
+      34,
+      34,
+      167,
+      206
     ]
   ],
   "extent": [

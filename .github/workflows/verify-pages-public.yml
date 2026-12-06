@@ -1,0 +1,32 @@
+name: Verify public GitHub Pages PWA
+on:
+  push:
+    branches: [main, feature/v5.2-offline-routing]
+    paths:
+      - 'index.html'
+      - '.github/workflows/verify-pages-public.yml'
+      - 'tools/verify_public_pages.py'
+      - 'tests/public-pwa-smoke.cjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-http:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public website and PWA assets, not repository files
+        shell: bash
+        run: |
+          if [ "$GITHUB_REF_NAME" = main ]; then version=5.2; else version=5.1; fi
+          python3 tools/verify_public_pages.py "$version"
+      - name: Install public-browser verifier
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Verify actual public service worker and install manifest in Chromium
+        shell: bash
+        run: |
+          if [ "$GITHUB_REF_NAME" = main ]; then version=5.2; else version=5.1; fi
+          node tests/public-pwa-smoke.cjs "$version"

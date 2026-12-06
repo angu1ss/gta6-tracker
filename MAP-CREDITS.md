@@ -1,4 +1,4 @@
-# Cartographic credits · GTA 6 Progression Tracker & Map v5.1
+# Cartographic credits · GTA 6 Progression Tracker & Map v5.2
 
 The game is fictional; coordinates are not GPS or WGS84.
 
@@ -21,3 +21,7 @@ Upstream credits and license link are displayed below the map. No claim is made 
 ## Location layer
 
 The v4.2 location layer is retained unchanged. See `coordinates.json`, `coordinate-build/README.md` and the v4.2 section in README for source-level provenance. Sources include Open GTA 6 Map, GTA6Help, GTA 6 Neon Map and the original contributions cited there. A selected location does not equal independent verification in-game. Review candidates and private locations remain distinct.
+
+## Road routing (beta)
+
+Open GTA 6 Map, fbritoferreira and contributors — CC BY 4.0. [Pinned roads.json](https://github.com/fbritoferreira/gta6/blob/1e347d159fd62836c20570d41040883e3fcb62a9/public/data/roads.json) (blob 65335c8a20244e2fb1b3f9ea6fe6744b51f4b0b0). Projected into game meters, quantized to 4 m vertices, undirected adjacency graph; not game GPS. Offline blocks contain unchanged GTADB JPEG bytes. See MAP-V5.2.md for restrictions.

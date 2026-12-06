@@ -1,0 +1,13 @@
+# GTA 6 Tracker v5.2 — high-detail map, offline packs, road routing beta
+
+- GTADB Day at z0–6, source pinned in map/gtadb/manifest.json. 31,022 unmodified 256×256 JPEGs; 0.5 in-game m per native pixel at z6 (not a claim of positional accuracy). The source is a community reconstruction, not the original pause-menu raster.
+- Offline packages: z0–3 / z0–5 / z0–6. Indexed blocks of up to 256 original JPEGs; SHA-256 verified before caching. Resume or pause without resetting progress; remove only downloaded map storage. Pack size shown before download; full tile set ~82.2 MiB plus road graph ~5.8 MiB. Safari storage eviction is possible. No mandatory full download.
+- Approximate road navigation: Open GTA 6 Map, CC BY 4.0, [pinned source](https://github.com/fbritoferreira/gta6/blob/1e347d159fd62836c20570d41040883e3fcb62a9/public/data/roads.json) blob 65335c8a20244e2fb1b3f9ea6fe6744b51f4b0b0. Projected to game X/Y, quantized to 4 m vertices and connected along source polylines. A* runs in a worker. Undirected; does not encode bridges, turn restrictions, one-way roads or traffic. Max 20 legs; endpoints snapped within 180 m. Disconnected legs and endpoint connectors remain dashed, not confirmed drivable. The largest connected component covers ~77% of graph vertices; no fabricated links.
+- 3D / verification: external links only, including GTA VI Explorer and Loreside. Actual local 3D remains blocked on source rights and aligned numeric elevations/building meshes. No fake 3D rendering. The exact visual match of GTADB to in-game map and the accuracy of individual markers require gameplay verification. The existing per-marker correction UI is preserved.
+- PWA: manifest, installation scope, app origin, storage keys, original catalog IDs and coordinate dataset unchanged. Cache version updated; downloadable pack survives app-shell upgrades. Export progress before testing storage changes.
+
+## Checks
+Run `node --test tests/map-basemap.test.cjs tests/map-data-v52.test.cjs`. Build asset workflows validate all source tiles against their indexed block bytes, graph connectivity and site size. Browser smoke workflow tests the project subpath, map layers, filters, markers, offline pack and service worker. Mobile WebKit emulation is not a real iPhone/iPad.
+
+## Source and release gate
+See MAP-CREDITS.md. Check the browser run on the final commit, then publish. For visual acceptance compare GTADB with the in-game pause menu at identifiable roads in Vice City, Port Gellhorn, Hamlet and the Keys; do not mark as exact before this check. Do not copy restricted 3D or undocumented live API assets.

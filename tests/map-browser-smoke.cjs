@@ -12,7 +12,7 @@ async function smoke(engine,name,options,offline){
   page.on('response',r=>{if(/\/map\/gtadb\/\d+\/\d+,\d+,\d+\.jpg$/.test(r.url()))tileResponses.push({status:r.status(),url:r.url()})});
   const status=()=>page.locator('#mapTileState').innerText();
   const openMap=async()=>{await page.locator('[data-panel="map"]').click();await page.locator('#mapCanvas').waitFor({state:'visible'})};
-  const waitGame=async()=>page.waitForFunction(()=>/пакет z0–5 · z\d+ · загружено/.test(document.getElementById('mapTileState').textContent),{},{timeout:30000});
+  const waitGame=async()=>page.waitForFunction(()=>/пакет z0–6 · z\d+ · загружено/.test(document.getElementById('mapTileState').textContent),{},{timeout:30000});
   try{
     await page.goto(url,{waitUntil:'domcontentloaded'});
     await openMap();
@@ -35,6 +35,20 @@ async function smoke(engine,name,options,offline){
     assert.match(await page.locator('#mapSelected h3').innerText(),/Big Shots/);
     await waitGame();
     await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-selected.png'});
+    // Actual graph/UI route between two known points in the same connected component.
+    await page.locator('#mapSearch').fill('el-01');
+    await page.locator('#mapList').getByRole('button',{name:'На карте',exact:true}).first().click();
+    await page.locator('#mapSelected').getByRole('button',{name:'Отсюда',exact:true}).click();
+    await page.locator('#mapSearch').fill('mkt-12');
+    await page.locator('#mapRoadRoute').click();
+    await page.waitForFunction(()=>document.getElementById('mapRoadStatus').textContent.includes('1 из 1 участков по дорогам'),{},{timeout:60000});
+    await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-roads.png'});
+    await page.locator('#mapRoadClear').click();
+    await page.locator('#mapClearStart').click();
+    await page.locator('#mapRouteMode').selectOption('queue');
+    await page.locator('#mapSearch').fill('gun-06');
+    await page.locator('#mapList').getByRole('button',{name:'На карте',exact:true}).first().click();
+    await waitGame();
     await page.locator('#mapAddPin').click();
     const canvas=page.locator('#mapCanvas'),bounds=await canvas.boundingBox();
     assert.ok(bounds&&bounds.width>0&&bounds.height>0);
@@ -43,11 +57,21 @@ async function smoke(engine,name,options,offline){
     await page.locator('#mapPinName').fill('CI personal marker');
     await page.locator('#mapPinForm button[type=submit]').click();
     assert.match(await page.locator('#mapSelected h3').innerText(),/CI personal marker/);
+    await page.locator('#map3DOpen').click();await page.locator('#map3DDialog').waitFor({state:'visible'});await page.locator('#map3DClose').click();
     if(offline){
       await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:30000});
       const sw=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return {scope:r.scope,state:r.active?.state,manifest:await (await fetch('./manifest.webmanifest')).json()}});
       assert.equal(sw.state,'activated');assert.equal(sw.scope,url);
       assert.equal(sw.manifest.scope,'./');assert.equal(sw.manifest.start_url,'./');
+      await page.locator('#mapOfflineOpen').click();
+      await page.locator('#mapOfflineLevel').selectOption('3');
+      await page.locator('#mapOfflineDownload').click();
+      await page.waitForFunction(()=>document.getElementById('mapOfflineStatus').textContent.includes('Пакет полностью сохранён'),{},{timeout:120000});
+      await page.locator('#mapOfflineClose').click();
+      const packed=await page.evaluate(async()=>{
+        const c=await caches.keys(),pack=c.find(k=>k.startsWith('gta6-tracker-offline-gtadb'));
+        return pack&&(await(await caches.open(pack)).keys()).length;
+      });assert.ok(packed>4);
       const cached=await page.evaluate(async()=>{const c=await caches.keys();return Promise.all(c.map(async k=>({name:k,urls:(await (await caches.open(k)).keys()).map(r=>r.url)})))});
       assert.ok(cached.some(c=>c.urls.some(u=>u.includes('/map/gtadb/0/0,'))));
       await context.setOffline(true);
@@ -57,10 +81,12 @@ async function smoke(engine,name,options,offline){
       await page.locator('#mapStatus').selectOption('all');
       await page.locator('#mapSearch').fill('CI personal marker');
       assert.match(await page.locator('#mapList').innerText(),/CI personal marker/);
+      const p=await page.evaluate(async()=>{const r=await fetch('./map/gtadb/3/3,10,10.jpg');const b=new Uint8Array(await r.arrayBuffer());return [r.status,b[0],b[1]]});assert.deepEqual(p,[200,255,216]);
+      const routeOffline=await page.evaluate(()=>new Promise((resolve,reject)=>{const w=new Worker('./route-worker.js');const t=setTimeout(()=>{w.terminate();reject(Error('offline worker timeout'))},30000);w.onmessage=e=>{clearTimeout(t);w.terminate();resolve(e.data)};w.onerror=e=>{clearTimeout(t);w.terminate();reject(Error(e.message))};w.postMessage({id:42,points:[[-2596,-3170],[-2223,-3188]]})}));assert.equal(routeOffline.legs[0].ok,true);
       await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-offline.png'});
     }
     assert.deepEqual(errors,[]);
-    console.log(name+': local tiles, zoom, layer switch, search, personal marker'+(offline?', active SW and offline reload':'')+' passed');
+    console.log(name+': local tiles, zoom, layer switch, search, road routing, personal marker'+(offline?', active SW and offline reload':'')+' passed');
   }finally{await browser.close()}
 }
 (async()=>{await fs.mkdir(out,{recursive:true});

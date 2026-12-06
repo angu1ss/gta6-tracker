@@ -1,25 +1,27 @@
-name: Verify map in browsers
+name: Verify v5.2 in browsers
 on:
   push:
-    branches: [feature/v5.1-game-map]
+    branches: [feature/v5.2-offline-routing]
     paths:
       - 'tests/map-browser-smoke.cjs'
       - '.github/workflows/map-browser-smoke.yml'
       - 'index.html'
       - 'map.js'
       - 'sw.js'
+      - 'map-offline.js'
+      - 'route-worker.js'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   browser-smoke:
-    if: github.ref_name == 'feature/v5.1-game-map'
+    if: github.ref_name == 'feature/v5.2-offline-routing'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Static checks
-        run: node --test tests/map-basemap.test.cjs
+        run: node --test tests/map-basemap.test.cjs tests/map-data-v52.test.cjs
       - name: Install pinned browser test runner
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1

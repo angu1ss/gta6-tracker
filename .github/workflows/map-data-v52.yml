@@ -1,0 +1,53 @@
+name: Build v5.2 map data
+on:
+  push:
+    branches: [feature/v5.2-offline-routing]
+    paths:
+      - '.github/workflows/map-data-v52.yml'
+      - 'tools/build_offline_pack.py'
+      - 'tools/build_road_graph.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: map-data-v52
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref_name == 'feature/v5.2-offline-routing'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Fetch pinned map data, extend to z6
+        shell: bash
+        run: |
+          set -euo pipefail
+          upstream="$RUNNER_TEMP/gtadb"
+          git init "$upstream"
+          git -C "$upstream" remote add origin https://github.com/rolux/gtadb.org.git
+          git -C "$upstream" sparse-checkout init --cone
+          git -C "$upstream" sparse-checkout set maps/tiles/6/day/{0,1,2,3,4,5,6}
+          git -C "$upstream" fetch --depth=1 --filter=blob:none origin 7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1
+          git -C "$upstream" checkout --detach FETCH_HEAD
+          python3 tools/import_gtadb_tiles.py "$upstream" --max-zoom 6 --max-mib 300
+          curl --retry 3 -fLsS https://raw.githubusercontent.com/fbritoferreira/gta6/1e347d159fd62836c20570d41040883e3fcb62a9/public/data/roads.json -o "$RUNNER_TEMP/roads.json"
+          python3 tools/build_road_graph.py "$RUNNER_TEMP/roads.json"
+          python3 tools/build_offline_pack.py
+      - name: Verify source tile bytes, graph, offline chunks and total site size
+        run: |
+          node --test tests/map-basemap.test.cjs tests/map-data-v52.test.cjs
+          python3 -c 'from pathlib import Path; s=sum(p.stat().st_size for p in Path(".").rglob("*") if p.is_file() and ".git" not in p.parts); print("Site bytes",s); assert s < 900*1024*1024'
+      - name: Commit only validated local assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "feature/v5.2-offline-routing"
+          git add -- map/gtadb map/offline map/road-graph.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Vendor z6 tiles, indexed offline packs and road graph"
+          git push origin HEAD:refs/heads/feature/v5.2-offline-routing
