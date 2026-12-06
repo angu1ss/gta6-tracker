@@ -1,0 +1,70 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs/promises');
+const {chromium,webkit,devices}=require('playwright');
+const url='http://127.0.0.1:8765/gta6-tracker/';
+const out='test-artifacts';
+async function smoke(engine,name,options,offline){
+  const browser=await engine.launch({headless:true});
+  const context=await browser.newContext(options);
+  const page=await context.newPage(),errors=[],tileResponses=[];
+  page.on('pageerror',err=>errors.push(err.message));
+  page.on('response',r=>{if(/\/map\/gtadb\/\d+\/\d+,\d+,\d+\.jpg$/.test(r.url()))tileResponses.push({status:r.status(),url:r.url()})});
+  const status=()=>page.locator('#mapTileState').innerText();
+  const openMap=async()=>{await page.locator('[data-panel="map"]').click();await page.locator('#mapCanvas').waitFor({state:'visible'})};
+  const waitGame=async()=>page.waitForFunction(()=>/пакет z0–5 · z\d+ · загружено/.test(document.getElementById('mapTileState').textContent),{},{timeout:30000});
+  try{
+    await page.goto(url,{waitUntil:'domcontentloaded'});
+    await openMap();
+    assert.equal(await page.locator('#mapBase').inputValue(),'game');
+    await waitGame();
+    assert.ok(tileResponses.some(r=>r.status===200),'local map tile returned HTTP 200');
+    await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-overview.png'});
+    for(let i=0;i<4;i++)await page.locator('#mapZoomIn').click();
+    await waitGame();
+    assert.ok(tileResponses.some(r=>/\/gtadb\/[1-5]\//.test(r.url)&&r.status===200),'native zoom tile loaded');
+    await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-detail.png'});
+    await page.locator('#mapOptions summary').click();
+    await page.locator('#mapBase').selectOption('offline');
+    await page.waitForFunction(()=>/Локальная упрощённая карта/.test(document.getElementById('mapTileState').textContent));
+    await page.locator('#mapBase').selectOption('game');
+    await waitGame();
+    await page.locator('#mapStatus').selectOption('all');
+    await page.locator('#mapSearch').fill('gun-06');
+    await page.locator('#mapList').getByRole('button',{name:'На карте',exact:true}).first().click();
+    assert.match(await page.locator('#mapSelected h3').innerText(),/Big Shots/);
+    await waitGame();
+    await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-selected.png'});
+    await page.locator('#mapAddPin').click();
+    const canvas=page.locator('#mapCanvas'),bounds=await canvas.boundingBox();
+    assert.ok(bounds&&bounds.width>0&&bounds.height>0);
+    await canvas.click({position:{x:Math.round(bounds.width/2),y:Math.round(bounds.height/2)}});
+    await page.locator('#mapPinDialog').waitFor({state:'visible'});
+    await page.locator('#mapPinName').fill('CI personal marker');
+    await page.locator('#mapPinForm button[type=submit]').click();
+    assert.match(await page.locator('#mapSelected h3').innerText(),/CI personal marker/);
+    if(offline){
+      await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:30000});
+      const sw=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return {scope:r.scope,state:r.active?.state,manifest:await (await fetch('./manifest.webmanifest')).json()}});
+      assert.equal(sw.state,'activated');assert.equal(sw.scope,url);
+      assert.equal(sw.manifest.scope,'./');assert.equal(sw.manifest.start_url,'./');
+      const cached=await page.evaluate(async()=>{const c=await caches.keys();return Promise.all(c.map(async k=>({name:k,urls:(await (await caches.open(k)).keys()).map(r=>r.url)})))});
+      assert.ok(cached.some(c=>c.urls.some(u=>u.includes('/map/gtadb/0/0,'))));
+      await context.setOffline(true);
+      await page.reload({waitUntil:'domcontentloaded'});
+      await openMap();
+      await waitGame();
+      await page.locator('#mapStatus').selectOption('all');
+      await page.locator('#mapSearch').fill('CI personal marker');
+      assert.match(await page.locator('#mapList').innerText(),/CI personal marker/);
+      await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-offline.png'});
+    }
+    assert.deepEqual(errors,[]);
+    console.log(name+': local tiles, zoom, layer switch, search, personal marker'+(offline?', active SW and offline reload':'')+' passed');
+  }finally{await browser.close()}
+}
+(async()=>{await fs.mkdir(out,{recursive:true});
+  await smoke(chromium,'chromium-desktop',{viewport:{width:1440,height:1000}},true);
+  await smoke(webkit,'webkit-iphone',devices['iPhone 13'],false);
+  await smoke(webkit,'webkit-ipad',devices['iPad Mini'],false);
+})().catch(err=>{console.error(err);process.exitCode=1});

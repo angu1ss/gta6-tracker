@@ -1,0 +1,49 @@
+name: Import GTADB 2D map
+on:
+  push:
+    branches: [feature/v5.1-game-map]
+    paths:
+      - '.github/workflows/import-gtadb-map.yml'
+      - 'tools/import_gtadb_tiles.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gtadb-map-import-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref_name == 'feature/v5.1-game-map'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Validate seed and code
+        run: node --test tests/map-basemap.test.cjs
+      - name: Check out pinned upstream tile directories only
+        shell: bash
+        run: |
+          set -euo pipefail
+          upstream="$RUNNER_TEMP/gtadb"
+          git init "$upstream"
+          git -C "$upstream" remote add origin https://github.com/rolux/gtadb.org.git
+          git -C "$upstream" sparse-checkout init --cone
+          git -C "$upstream" sparse-checkout set maps/tiles/6/day/{0,1,2,3,4,5}
+          git -C "$upstream" fetch --depth=1 --filter=blob:none origin 7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1
+          git -C "$upstream" checkout --detach FETCH_HEAD
+          python3 tools/import_gtadb_tiles.py "$upstream" --max-zoom 5
+      - name: Validate complete map
+        run: node --test tests/map-basemap.test.cjs
+      - name: Commit only validated map assets to the feature branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "feature/v5.1-game-map"
+          git add -- map/gtadb
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Vendor verified GTADB Day tile pyramid (z0–5)"
+          git push origin HEAD:refs/heads/feature/v5.1-game-map

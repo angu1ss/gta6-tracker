@@ -1,8 +1,12 @@
-# Cartographic credits · Leonida Completion Tracker v5.0
+# Cartographic credits · GTA 6 Progression Tracker & Map v5.1
 
 The game is fictional; coordinates are not GPS or WGS84.
 
-## Map base
+## Default 2D base — GTADB Day
+
+GTA VI Map Tiles — GTADB.ORG and contributors. [Source snapshot](https://github.com/rolux/gtadb.org/tree/7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1/maps/tiles/6/day); [declared data license CC BY 4.0](https://github.com/rolux/gtadb.org/blob/7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1/LICENSE-DATA). Local copies of unmodified JPEGs, no live GTADB requests. Game graphics © Rockstar Games / Take-Two; upstream's license does not establish independent rights to the original game artwork. This is a fan-resource map; visual accuracy against the game has not yet been verified. See MAP-V5.1.md for the release gate and source projection.
+
+## Alternative map base
 
 **Open GTA 6 Map** by fbritoferreira and contributors — CC BY 4.0, according to [the upstream repository license](https://github.com/fbritoferreira/gta6/blob/main/LICENSE).
 
