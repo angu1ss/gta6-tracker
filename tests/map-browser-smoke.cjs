@@ -26,7 +26,7 @@ async function smoke(engine,name,options,offline){
     await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-detail.png'});
     await page.locator('#mapOptions summary').click();
     await page.locator('#mapBase').selectOption('offline');
-    assert.match(await status(),/Локальная упрощённая карта/);
+    await page.waitForFunction(()=>/Локальная упрощённая карта/.test(document.getElementById('mapTileState').textContent));
     await page.locator('#mapBase').selectOption('game');
     await waitGame();
     await page.locator('#mapStatus').selectOption('all');
