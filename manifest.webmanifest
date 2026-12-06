@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "GTA 6 Progression Tracker & Map",
+  "short_name": "GTA 6 Tracker",
+  "description": "Трекер GTA VI: интерактивная карта, планировщик, пять каталогов и игровые координаты",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d101b",
+  "theme_color": "#101423",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

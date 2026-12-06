@@ -1,0 +1,6890 @@
+{
+  "version": 1,
+  "asOf": "2026-12-05",
+  "sources": {
+    "clothes": [
+      "PowerPyx · 67 clothing stores",
+      "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+    ],
+    "shoes": [
+      "PowerPyx · 17 footwear stores",
+      "https://www.powerpyx.com/gta-6-all-footwear-stores-locations/"
+    ],
+    "guns": [
+      "PowerPyx · 24 gun stores",
+      "https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/"
+    ],
+    "conv": [
+      "PowerPyx · 72 convenience stores",
+      "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    ],
+    "fuel": [
+      "PowerPyx · 57 gas stations",
+      "https://www.powerpyx.com/gta-6-all-gas-stations-locations"
+    ],
+    "electronics": [
+      "PowerPyx · 15 electronics stores",
+      "https://www.powerpyx.com/gta-6-all-electronics-stores-locations/"
+    ],
+    "town": [
+      "GTA Town · stores and clothing stock",
+      "https://gtatown.com/style/stores"
+    ],
+    "townmap": [
+      "GTA Town · clothing map",
+      "https://gtatown.com/map/clothing-stores"
+    ],
+    "vice": [
+      "Vice.city · clothing stock by store",
+      "https://vice.city/stores/"
+    ],
+    "guide": [
+      "Leonida Guide · regional clothing and footwear map",
+      "https://leonidaguide.com/guides/gta-6-clothing-stores-barbers-tattoos"
+    ],
+    "neon": [
+      "GTA 6 Neon Map · game coordinates",
+      "https://gta6neonmap.com/en/places/clothing/"
+    ],
+    "help": [
+      "GTA6Help · data and credits",
+      "https://gta6help.com/map/data/"
+    ],
+    "helpcl": [
+      "GTA6Help · map with clothing and shoes",
+      "https://gta6help.com/guides/gta-6-clothing-stores/"
+    ],
+    "helpgun": [
+      "GTA6Help · gun shop coordinates",
+      "https://gta6help.com/map/gun-stores/"
+    ],
+    "helpconv": [
+      "GTA6Help · convenience shop coordinates",
+      "https://gta6help.com/map/convenience-stores/"
+    ],
+    "helpelec": [
+      "GTA6Help · electronics coordinates",
+      "https://gta6help.com/map/electronics/"
+    ],
+    "guntown": [
+      "GTA Town · gun store locations",
+      "https://gtatown.com/map/gun-stores"
+    ],
+    "gun2": [
+      "All Things How · gun store locations",
+      "https://allthings.how/gta-6/map/gun-store/"
+    ],
+    "fits": [
+      "GTA VI Guide · wearable items and store stock",
+      "https://gtaviguide.co.uk/fits/"
+    ],
+    "map": [
+      "GTA6Help · interactive map",
+      "https://gta6help.com/map/"
+    ],
+    "mod": [
+      "GTA6Help · mod shops",
+      "https://gta6help.com/map/mod-shops/"
+    ],
+    "area": [
+      "GTA6Gang · area finder",
+      "https://gta6gang.com/pages/gta6-area-finder.html"
+    ],
+    "ops": [
+      "GTA6Ops · clothing store index",
+      "https://gta6ops.com/guides/clothing-store-locations/"
+    ],
+    "shopmap": [
+      "GTA Town · shop map",
+      "https://gtatown.com/shops"
+    ]
+  },
+  "categories": {
+    "casual": "Повседневная",
+    "sport": "Спортивная",
+    "formal": "Классика",
+    "souvenir": "Сувениры / пляж",
+    "thrift": "Секонд-хенд",
+    "shoes": "Обувь",
+    "gun": "Оружейные / аутфиттеры",
+    "market": "АЗС / обычные магазины",
+    "electronics": "Электроника",
+    "extra": "Мерч / прочее"
+  },
+  "regions": [
+    {
+      "name": "Hamlet / Big Pine",
+      "note": "От склада Apollo — сначала Hamlet и по пути Big Pine."
+    },
+    {
+      "name": "Leonida Keys / Southwind",
+      "note": "Южный крюк: Southwind → Key Lento → обратно на материк."
+    },
+    {
+      "name": "Watson Bay / Grassrivers",
+      "note": "Западный выезд через Watson Bay и Grassrivers."
+    },
+    {
+      "name": "Capri",
+      "note": "Все точки Capri до выезда на север."
+    },
+    {
+      "name": "Port Gellhorn / Emerald Springs",
+      "note": "Порт, затем окрестности и северные дороги."
+    },
+    {
+      "name": "Ambrosia / Buckskin Swamp",
+      "note": "Северный обход через Ambrosia и Buckskin."
+    },
+    {
+      "name": "Mount Kalaga / Millport",
+      "note": "Северная часть карты; завершить до возврата в город."
+    },
+    {
+      "name": "Waning Sands / Belville",
+      "note": "Два торговых узла севернее Vice City."
+    },
+    {
+      "name": "Stockyard / Decor District / La Perle",
+      "note": "Северные кварталы Vice City."
+    },
+    {
+      "name": "Bayside / Crosstown / Rockridge",
+      "note": "Центрально-северная часть города."
+    },
+    {
+      "name": "Balsero / Little Cuba / Tisha-Wocka",
+      "note": "Западные кварталы, затем Little Cuba."
+    },
+    {
+      "name": "Downtown / Port Vice City",
+      "note": "Центр и компактная группа сувенирных магазинов у воды."
+    },
+    {
+      "name": "Salton / Tequesta / Southside / Peacock Bay",
+      "note": "Южные районы города."
+    },
+    {
+      "name": "Vice Beach",
+      "note": "Washington Beach и все филиалы Ocean Beach."
+    },
+    {
+      "name": "Уточнить район",
+      "note": "Магазины известны, но их точная ветка или район не подтверждены. Используй карту и уточнение меток."
+    }
+  ],
+  "shops": [
+    {
+      "id": "gun-06",
+      "name": "Big Shots",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "gun",
+      "brand": "Big Shots",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun",
+        "neon"
+      ],
+      "coord": [
+        -2324,
+        -3397
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Big Shots",
+        "Big Shots - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 1
+    },
+    {
+      "id": "el-01",
+      "name": "Zekes Gadgets",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "electronics",
+      "brand": "Zekes Gadgets",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -2596,
+        -3170
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Zekes Gadgets",
+        "Zekes Gadgets - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 2
+    },
+    {
+      "id": "gun-07",
+      "name": "Hamlet Traders",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "gun",
+      "brand": "Hamlet Traders",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Hamlet Traders",
+        "Hamlet Traders - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 3
+    },
+    {
+      "id": "mkt-12",
+      "name": "247",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Hamlet",
+        "24/7",
+        "247 Gas",
+        "247 - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 4
+    },
+    {
+      "id": "mkt-09",
+      "name": "Globe Oil Food Center",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "market",
+      "brand": "Globe Oil",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Globe Oil Food Center",
+        "Globe Oil Food Center - Hamlet",
+        "Globe Oil Gas",
+        "Globe Oil Food Center",
+        "Randy’s Big Gas Mart"
+      ],
+      "branchUncertain": false,
+      "order": 5
+    },
+    {
+      "id": "mkt-11",
+      "name": "LTD Food Mart",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "market",
+      "brand": "LTD",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "LTD Food Mart",
+        "LTD Food Mart - Hamlet",
+        "LTD Gas",
+        "LTD Gas - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 6
+    },
+    {
+      "id": "mkt-10",
+      "name": "Ramon's Groceries",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "market",
+      "brand": "Ramon's Groceries",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Ramon's Groceries",
+        "Ramon's Groceries - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 7
+    },
+    {
+      "id": "mkt-58",
+      "name": "Xero Gas",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Gas",
+        "Xero Gas - Hamlet",
+        "Xero Gas",
+        "Xero Gas - Hamlet",
+        "Xero Food Mart - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 8
+    },
+    {
+      "id": "cl-64",
+      "name": "Hamlet Thrift",
+      "area": "Hamlet",
+      "region": 0,
+      "category": "thrift",
+      "brand": "Hamlet Thrift",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Одежда и аксессуары секонд-хенд. Пункт #64 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Hamlet Thrift",
+        "Hamlet Thrift - Hamlet"
+      ],
+      "branchUncertain": false,
+      "order": 9
+    },
+    {
+      "id": "gun-04",
+      "name": "Richardson Hunting Supplies",
+      "area": "Big Pine",
+      "region": 0,
+      "category": "gun",
+      "brand": "Richardson Hunting Supplies",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Richardson Hunting Supplies",
+        "Richardson Hunting Supplies - Big Pine",
+        "Richardson Hunting"
+      ],
+      "branchUncertain": false,
+      "order": 10
+    },
+    {
+      "id": "gun-01",
+      "name": "Barrage Gun Supply",
+      "area": "Southwind",
+      "region": 1,
+      "category": "gun",
+      "brand": "Barrage Gun Supply",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -6416,
+        -6344
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Barrage Gun Supply",
+        "Barrage Gun Supply - Southwind"
+      ],
+      "branchUncertain": false,
+      "order": 11
+    },
+    {
+      "id": "mkt-01",
+      "name": "Xero Food Mart",
+      "area": "Southwind",
+      "region": 1,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Southwind",
+        "Xero Gas",
+        "Xero Gas - Southwind",
+        "Xero Food Mart - Southwind"
+      ],
+      "branchUncertain": false,
+      "order": 12
+    },
+    {
+      "id": "cl-39",
+      "name": "Leroy's",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "souvenir",
+      "brand": "Leroy's",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #39 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -3166,
+        -6662
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Leroy's",
+        "Leroy's - Key Lento"
+      ],
+      "branchUncertain": false,
+      "order": 13
+    },
+    {
+      "id": "cl-40",
+      "name": "The Wonder Whale",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "souvenir",
+      "brand": "The Wonder Whale",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #40 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -2942,
+        -6400
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "The Wonder Whale",
+        "The Wonder Whale - Key Lento",
+        "Wonderwhale",
+        "Wonder Whale"
+      ],
+      "branchUncertain": false,
+      "order": 14
+    },
+    {
+      "id": "cl-41",
+      "name": "Billie's Key Lento Gift Shop",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "souvenir",
+      "brand": "Billie's Key Lento Gift Shop",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #41 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -2378,
+        -5858
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Billie's Key Lento Gift Shop",
+        "Billie's Key Lento Gift Shop - Key Lento",
+        "Billes Keylentogift"
+      ],
+      "branchUncertain": false,
+      "order": 15
+    },
+    {
+      "id": "cl-42",
+      "name": "Key Lento Kahuna",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "souvenir",
+      "brand": "Key Lento Kahuna",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #42 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -2168,
+        -5765
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Key Lento Kahuna",
+        "Key Lento Kahuna - Key Lento"
+      ],
+      "branchUncertain": false,
+      "order": 16
+    },
+    {
+      "id": "ex-03",
+      "name": "Coastal Auto Care",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "extra",
+      "brand": "Coastal Auto Care",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Coastal Auto Care"
+      ],
+      "branchUncertain": false,
+      "order": 17
+    },
+    {
+      "id": "ex-05",
+      "name": "Key Lento Yard Sale",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "extra",
+      "brand": "Key Lento Yard Sale",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Key Lento Yard Sale"
+      ],
+      "branchUncertain": false,
+      "order": 18
+    },
+    {
+      "id": "ex-16",
+      "name": "The Rusty Anchor",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "extra",
+      "brand": "The Rusty Anchor",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "The Rusty Anchor"
+      ],
+      "branchUncertain": false,
+      "order": 19
+    },
+    {
+      "id": "gun-02",
+      "name": "Chuck's Tackle & Shot",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "gun",
+      "brand": "Chuck's Tackle & Shot",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Chuck's Tackle & Shot",
+        "Chuck's Tackle & Shot - Key Lento"
+      ],
+      "branchUncertain": false,
+      "order": 20
+    },
+    {
+      "id": "mkt-02",
+      "name": "247",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Key Lento",
+        "24/7",
+        "247 Gas",
+        "247 - Key Lento"
+      ],
+      "branchUncertain": false,
+      "order": 21
+    },
+    {
+      "id": "sh-01",
+      "name": "Flip Flop House",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "shoes",
+      "brand": "Flip Flop House",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #1 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Flip Flop House",
+        "Flip Flop House - Key Lento"
+      ],
+      "branchUncertain": false,
+      "order": 22
+    },
+    {
+      "id": "cl-63",
+      "name": "Nifty Threads Island Wear",
+      "area": "Key Lento",
+      "region": 1,
+      "category": "thrift",
+      "brand": "Nifty Threads Island Wear",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Одежда и аксессуары секонд-хенд. Пункт #63 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Nifty Threads Island Wear",
+        "Nifty Threads Island Wear - Key Lento"
+      ],
+      "branchUncertain": false,
+      "order": 23
+    },
+    {
+      "id": "mkt-05",
+      "name": "Xero Food Mart",
+      "area": "Grassrivers 1",
+      "region": 2,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Grassrivers 1",
+        "Xero Gas",
+        "Xero Gas - Grassrivers 1",
+        "Xero Food Mart - Grassrivers 1"
+      ],
+      "branchUncertain": true,
+      "order": 24
+    },
+    {
+      "id": "mkt-06",
+      "name": "Xero Food Mart",
+      "area": "Grassrivers 2",
+      "region": 2,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Grassrivers 2",
+        "Xero Gas",
+        "Xero Gas - Grassrivers 2",
+        "Xero Food Mart - Grassrivers 2"
+      ],
+      "branchUncertain": true,
+      "order": 25
+    },
+    {
+      "id": "gun-03",
+      "name": "Guns Aplenty!",
+      "area": "Watson Bay",
+      "region": 2,
+      "category": "gun",
+      "brand": "Guns Aplenty!",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -4836,
+        -3368
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Guns Aplenty!",
+        "Guns Aplenty! - Watson Bay"
+      ],
+      "branchUncertain": false,
+      "order": 26
+    },
+    {
+      "id": "cand-17",
+      "name": "Bayside Fashion",
+      "area": "Watson Bay",
+      "region": 2,
+      "category": "extra",
+      "brand": "Bayside Fashion",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Bayside Fashion"
+      ],
+      "branchUncertain": false,
+      "order": 27
+    },
+    {
+      "id": "mkt-03",
+      "name": "Globe Oil / Randy’s Big Gas Mart",
+      "area": "Watson Bay",
+      "region": 2,
+      "category": "market",
+      "brand": "Globe Oil",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Globe Oil / Randy’s Big Gas Mart",
+        "Globe Oil / Randy’s Big Gas Mart - Watson Bay",
+        "Globe Oil Gas",
+        "Globe Oil Food Center",
+        "Randy’s Big Gas Mart"
+      ],
+      "branchUncertain": false,
+      "order": 28
+    },
+    {
+      "id": "cl-43",
+      "name": "Lost Mines Souvenirs",
+      "area": "Capri",
+      "region": 3,
+      "category": "souvenir",
+      "brand": "Lost Mines Souvenirs",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #43 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -6257,
+        -696
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Lost Mines Souvenirs",
+        "Lost Mines Souvenirs - Capri",
+        "Lostmines Souvenirstore"
+      ],
+      "branchUncertain": false,
+      "order": 29
+    },
+    {
+      "id": "mkt-07",
+      "name": "Xero Food Mart",
+      "area": "Capri",
+      "region": 3,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -6536,
+        -186
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Capri",
+        "Xero Gas",
+        "Xero Gas - Capri",
+        "Xero Food Mart - Capri"
+      ],
+      "branchUncertain": false,
+      "order": 30
+    },
+    {
+      "id": "cl-29",
+      "name": "Nola",
+      "area": "Capri",
+      "region": 3,
+      "category": "formal",
+      "brand": "Nola",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #29 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -6889,
+        280
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Nola",
+        "Nola - Capri"
+      ],
+      "branchUncertain": false,
+      "order": 31
+    },
+    {
+      "id": "cl-30",
+      "name": "Ferruccio Tucci",
+      "area": "Capri",
+      "region": 3,
+      "category": "formal",
+      "brand": "Ferruccio Tucci",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #30 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -6935,
+        368
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Ferruccio Tucci",
+        "Ferruccio Tucci - Capri"
+      ],
+      "branchUncertain": false,
+      "order": 32
+    },
+    {
+      "id": "mkt-08",
+      "name": "LTD Food Mart",
+      "area": "Capri",
+      "region": 3,
+      "category": "market",
+      "brand": "LTD",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -6849,
+        542
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "LTD Food Mart",
+        "LTD Food Mart - Capri",
+        "LTD Gas",
+        "LTD Gas - Capri"
+      ],
+      "branchUncertain": false,
+      "order": 33
+    },
+    {
+      "id": "gun-05",
+      "name": "Woodhatch",
+      "area": "Capri",
+      "region": 3,
+      "category": "gun",
+      "brand": "Woodhatch",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Woodhatch",
+        "Woodhatch - Capri"
+      ],
+      "branchUncertain": false,
+      "order": 34
+    },
+    {
+      "id": "sh-02",
+      "name": "Callus",
+      "area": "Capri",
+      "region": 3,
+      "category": "shoes",
+      "brand": "Callus",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #2 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Callus",
+        "Callus - Capri"
+      ],
+      "branchUncertain": false,
+      "order": 35
+    },
+    {
+      "id": "mkt-51",
+      "name": "Sarena's Bargain Store",
+      "area": "Kelly County / Port Gellhorn",
+      "region": 4,
+      "category": "market",
+      "brand": "Sarena's Bargain Store",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Sarena's Bargain Store",
+        "Sarena's Bargain Store - Kelly County / Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 36
+    },
+    {
+      "id": "gun-21",
+      "name": "Pawn & Gun",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "gun",
+      "brand": "Pawn & Gun",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -6347,
+        3365
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Pawn & Gun",
+        "Pawn & Gun - Port Gellhorn",
+        "Pawn Gun",
+        "Pawn & Gun - Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 37
+    },
+    {
+      "id": "el-15",
+      "name": "Game Horde",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "electronics",
+      "brand": "Game Horde",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -6363,
+        3879
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Game Horde",
+        "Game Horde - Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 38
+    },
+    {
+      "id": "gun-22",
+      "name": "Gellhorn Outfitters",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "gun",
+      "brand": "Gellhorn Outfitters",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -6743,
+        4032
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Gellhorn Outfitters",
+        "Gellhorn Outfitters - Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 39
+    },
+    {
+      "id": "gun-26",
+      "name": "Rodgers Ranch",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "gun",
+      "brand": "Rodgers Ranch",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -5968,
+        4545
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Rodgers Ranch",
+        "Rodgers Ranch - Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 40
+    },
+    {
+      "id": "ex-06",
+      "name": "Port Gellhorn Yard Sale",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "extra",
+      "brand": "Port Gellhorn Yard Sale",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Port Gellhorn Yard Sale"
+      ],
+      "branchUncertain": false,
+      "order": 41
+    },
+    {
+      "id": "mkt-52",
+      "name": "247",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Port Gellhorn",
+        "24/7",
+        "247 Gas",
+        "247 - Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 42
+    },
+    {
+      "id": "sh-17",
+      "name": "WHS",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "shoes",
+      "brand": "WHS",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #17 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "WHS",
+        "WHS - Port Gellhorn",
+        "We Have Shoes"
+      ],
+      "branchUncertain": false,
+      "order": 43
+    },
+    {
+      "id": "cl-67",
+      "name": "Bargain World",
+      "area": "Port Gellhorn",
+      "region": 4,
+      "category": "thrift",
+      "brand": "Bargain World",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Одежда и аксессуары секонд-хенд. Пункт #67 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Bargain World",
+        "Bargain World - Port Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 44
+    },
+    {
+      "id": "mkt-50",
+      "name": "Alpha Convenience Store",
+      "area": "Gellhorn",
+      "region": 4,
+      "category": "market",
+      "brand": "Alpha Gas",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Alpha Convenience Store",
+        "Alpha Convenience Store - Gellhorn",
+        "Alpha Gas - Gellhorn"
+      ],
+      "branchUncertain": false,
+      "order": 45
+    },
+    {
+      "id": "mkt-48",
+      "name": "247",
+      "area": "Emerald Springs",
+      "region": 4,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Emerald Springs",
+        "24/7",
+        "247 Gas",
+        "247 - Emerald Springs"
+      ],
+      "branchUncertain": false,
+      "order": 46
+    },
+    {
+      "id": "mkt-49",
+      "name": "Xero Food Mart",
+      "area": "Ambrosia",
+      "region": 5,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -2659,
+        4157
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Ambrosia",
+        "Xero Gas",
+        "Xero Gas - Ambrosia",
+        "Xero Food Mart - Ambrosia"
+      ],
+      "branchUncertain": false,
+      "order": 47
+    },
+    {
+      "id": "gun-23",
+      "name": "Biff's Gun Supply",
+      "area": "Ambrosia",
+      "region": 5,
+      "category": "gun",
+      "brand": "Biff's Gun Supply",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -3298,
+        4243
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Biff's Gun Supply",
+        "Biff's Gun Supply - Ambrosia"
+      ],
+      "branchUncertain": false,
+      "order": 48
+    },
+    {
+      "id": "mkt-45",
+      "name": "Xero Food Mart",
+      "area": "Buckskin Swamp 1",
+      "region": 5,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Buckskin Swamp 1",
+        "Xero Gas",
+        "Xero Gas - Buckskin Swamp 1",
+        "Xero Food Mart - Buckskin Swamp 1"
+      ],
+      "branchUncertain": true,
+      "order": 49
+    },
+    {
+      "id": "mkt-46",
+      "name": "Xero Food Mart",
+      "area": "Buckskin Swamp 2",
+      "region": 5,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Buckskin Swamp 2",
+        "Xero Gas",
+        "Xero Gas - Buckskin Swamp 2",
+        "Xero Food Mart - Buckskin Swamp 2"
+      ],
+      "branchUncertain": true,
+      "order": 50
+    },
+    {
+      "id": "ex-02",
+      "name": "Thrillbilly Merch Store",
+      "area": "Frogswater",
+      "region": 5,
+      "category": "extra",
+      "brand": "Thrillbilly Merch Store",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Возможная дополнительная точка: проверь, доступна ли покупка.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Thrillbilly Merch Store"
+      ],
+      "branchUncertain": false,
+      "order": 51
+    },
+    {
+      "id": "mkt-47",
+      "name": "Xero Food Mart",
+      "area": "South Kelly County",
+      "region": 5,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - South Kelly County",
+        "Xero Gas",
+        "Xero Gas - South Kelly County",
+        "Xero Food Mart - South Kelly County"
+      ],
+      "branchUncertain": false,
+      "order": 52
+    },
+    {
+      "id": "mkt-60",
+      "name": "Globe Oil Gas",
+      "area": "Grayson",
+      "region": 6,
+      "category": "market",
+      "brand": "Globe Oil",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Globe Oil Gas",
+        "Globe Oil Gas - Grayson",
+        "Globe Oil Gas",
+        "Globe Oil Food Center",
+        "Randy’s Big Gas Mart"
+      ],
+      "branchUncertain": false,
+      "order": 53
+    },
+    {
+      "id": "mkt-53",
+      "name": "Huck's Pump N Go",
+      "area": "Lummox County",
+      "region": 6,
+      "category": "market",
+      "brand": "Huck's Pump N Go",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Huck's Pump N Go",
+        "Huck's Pump N Go - Lummox County"
+      ],
+      "branchUncertain": false,
+      "order": 54
+    },
+    {
+      "id": "mkt-57",
+      "name": "Trotman's Supermarket",
+      "area": "Lummox County",
+      "region": 6,
+      "category": "market",
+      "brand": "Trotman's Supermarket",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Trotman's Supermarket",
+        "Trotman's Supermarket - Lummox County"
+      ],
+      "branchUncertain": false,
+      "order": 55
+    },
+    {
+      "id": "mkt-55",
+      "name": "247",
+      "area": "Millport",
+      "region": 6,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Millport",
+        "24/7",
+        "247 Gas",
+        "247 - Millport"
+      ],
+      "branchUncertain": false,
+      "order": 56
+    },
+    {
+      "id": "mkt-56",
+      "name": "Xero Food Mart",
+      "area": "Millport",
+      "region": 6,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Millport",
+        "Xero Gas",
+        "Xero Gas - Millport",
+        "Xero Food Mart - Millport"
+      ],
+      "branchUncertain": false,
+      "order": 57
+    },
+    {
+      "id": "gun-24",
+      "name": "Rusty Willis Jr. Hunting Supplies",
+      "area": "Mount Kalaga / Dawson Dam",
+      "region": 6,
+      "category": "gun",
+      "brand": "Rusty Willis Jr. Hunting Supplies",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Rusty Willis Jr. Hunting Supplies",
+        "Rusty Willis Jr. Hunting Supplies - Mount Kalaga / Dawson Dam",
+        "R. Willis Jr. Supplies",
+        "Rusty Willis Jr Hunting Supplies"
+      ],
+      "branchUncertain": false,
+      "order": 58
+    },
+    {
+      "id": "mkt-54",
+      "name": "247",
+      "area": "West Kalaga",
+      "region": 6,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - West Kalaga",
+        "24/7",
+        "247 Gas",
+        "247 - West Kalaga"
+      ],
+      "branchUncertain": false,
+      "order": 59
+    },
+    {
+      "id": "cl-16",
+      "name": "This / That",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "casual",
+      "brand": "This / That",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #16 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -240,
+        3945
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "This / That",
+        "This / That - Waning Sands",
+        "Thisthat",
+        "This That"
+      ],
+      "branchUncertain": false,
+      "order": 60
+    },
+    {
+      "id": "cl-28",
+      "name": "Alpha Sports",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "sport",
+      "brand": "Alpha Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #28 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -154,
+        3947
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Alpha Sports",
+        "Alpha Sports - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 61
+    },
+    {
+      "id": "cl-17",
+      "name": "Mid",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "casual",
+      "brand": "Mid",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #17 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -154,
+        4019
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Mid",
+        "Mid - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 62
+    },
+    {
+      "id": "cl-38",
+      "name": "Ferruccio Tucci",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "formal",
+      "brand": "Ferruccio Tucci",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #38 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -180,
+        4047
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Ferruccio Tucci",
+        "Ferruccio Tucci - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 63
+    },
+    {
+      "id": "mkt-44",
+      "name": "247",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Waning Sands",
+        "24/7",
+        "247 Gas",
+        "247 - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 64
+    },
+    {
+      "id": "mkt-43",
+      "name": "Xero Food Mart",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Waning Sands",
+        "Xero Gas",
+        "Xero Gas - Waning Sands",
+        "Xero Food Mart - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 65
+    },
+    {
+      "id": "sh-16",
+      "name": "Callus",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "shoes",
+      "brand": "Callus",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #16 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Callus",
+        "Callus - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 66
+    },
+    {
+      "id": "sh-15",
+      "name": "Podium Sports",
+      "area": "Waning Sands",
+      "region": 7,
+      "category": "shoes",
+      "brand": "Podium Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #15 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Podium Sports",
+        "Podium Sports - Waning Sands"
+      ],
+      "branchUncertain": false,
+      "order": 67
+    },
+    {
+      "id": "mkt-40",
+      "name": "Xero Food Mart",
+      "area": "Belville",
+      "region": 7,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -1423,
+        2521
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Belville",
+        "Xero Gas",
+        "Xero Gas - Belville",
+        "Xero Food Mart - Belville"
+      ],
+      "branchUncertain": false,
+      "order": 68
+    },
+    {
+      "id": "mkt-41",
+      "name": "247",
+      "area": "Belville",
+      "region": 7,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -1795,
+        2703
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "247",
+        "247 - Belville",
+        "24/7",
+        "247 Gas",
+        "247 - Belville"
+      ],
+      "branchUncertain": false,
+      "order": 69
+    },
+    {
+      "id": "gun-20",
+      "name": "Tactical Outlet Guns",
+      "area": "Belville",
+      "region": 7,
+      "category": "gun",
+      "brand": "Tactical Outlet Guns",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -2018,
+        2820
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Tactical Outlet Guns",
+        "Tactical Outlet Guns - Belville"
+      ],
+      "branchUncertain": false,
+      "order": 70
+    },
+    {
+      "id": "el-14",
+      "name": "Empowered Electronics",
+      "area": "Belville",
+      "region": 7,
+      "category": "electronics",
+      "brand": "Empowered Electronics",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -1311,
+        2897
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Empowered Electronics",
+        "Empowered Electronics - Belville",
+        "Belville Electronics"
+      ],
+      "branchUncertain": false,
+      "order": 71
+    },
+    {
+      "id": "mkt-42",
+      "name": "Alpha Convenience Store",
+      "area": "Belville",
+      "region": 7,
+      "category": "market",
+      "brand": "Alpha Gas",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -794,
+        2938
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "Alpha Convenience Store",
+        "Alpha Convenience Store - Belville",
+        "Alpha Gas - Belville"
+      ],
+      "branchUncertain": false,
+      "order": 72
+    },
+    {
+      "id": "cl-08",
+      "name": "Stock 305",
+      "area": "Stockyard",
+      "region": 8,
+      "category": "casual",
+      "brand": "Stock 305",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": true,
+      "note": "Повседневные вещи, аксессуары. Пункт #8 в гайде PowerPyx. Только Ultimate Edition.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -344,
+        1774
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Stock 305",
+        "Stock 305 - Stockyard"
+      ],
+      "branchUncertain": false,
+      "order": 73
+    },
+    {
+      "id": "gun-18",
+      "name": "Iron & Oak",
+      "area": "Stockyard",
+      "region": 8,
+      "category": "gun",
+      "brand": "Iron & Oak",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Магазин есть, одежду проверь по значку футболки.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -266,
+        1837
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Iron & Oak",
+        "Iron & Oak - Stockyard",
+        "Ironandoak",
+        "Iron and Oak"
+      ],
+      "branchUncertain": false,
+      "order": 74
+    },
+    {
+      "id": "cand-01",
+      "name": "Glamour Clothing",
+      "area": "Stockyard",
+      "region": 8,
+      "category": "extra",
+      "brand": "Glamour Clothing",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Glamour Clothing"
+      ],
+      "branchUncertain": false,
+      "order": 75
+    },
+    {
+      "id": "cand-02",
+      "name": "Marco Wholesale Footwear",
+      "area": "Stockyard",
+      "region": 8,
+      "category": "extra",
+      "brand": "Marco Wholesale Footwear",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Marco Wholesale Footwear"
+      ],
+      "branchUncertain": false,
+      "order": 76
+    },
+    {
+      "id": "cl-66",
+      "name": "Dr Froogal",
+      "area": "Stockyard",
+      "region": 8,
+      "category": "thrift",
+      "brand": "Dr Froogal",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Одежда и аксессуары секонд-хенд. Пункт #66 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Dr Froogal",
+        "Dr Froogal - Stockyard"
+      ],
+      "branchUncertain": false,
+      "order": 77
+    },
+    {
+      "id": "cl-09",
+      "name": "Slinger",
+      "area": "Decor District",
+      "region": 8,
+      "category": "casual",
+      "brand": "Slinger",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #9 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -338,
+        2097
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Slinger",
+        "Slinger - Decor District"
+      ],
+      "branchUncertain": false,
+      "order": 78
+    },
+    {
+      "id": "cl-36",
+      "name": "Nola",
+      "area": "Decor District",
+      "region": 8,
+      "category": "formal",
+      "brand": "Nola",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #36 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -245,
+        2175
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Nola",
+        "Nola - Decor District"
+      ],
+      "branchUncertain": false,
+      "order": 79
+    },
+    {
+      "id": "cl-37",
+      "name": "Ferruccio Tucci",
+      "area": "Decor District",
+      "region": 8,
+      "category": "formal",
+      "brand": "Ferruccio Tucci",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #37 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -251,
+        2211
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Ferruccio Tucci",
+        "Ferruccio Tucci - Decor District"
+      ],
+      "branchUncertain": false,
+      "order": 80
+    },
+    {
+      "id": "cl-10",
+      "name": "This / That",
+      "area": "Decor District",
+      "region": 8,
+      "category": "casual",
+      "brand": "This / That",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #10 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -233,
+        2314
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "This / That",
+        "This / That - Decor District",
+        "Thisthat",
+        "This That"
+      ],
+      "branchUncertain": false,
+      "order": 81
+    },
+    {
+      "id": "sh-09",
+      "name": "Callus",
+      "area": "Decor District",
+      "region": 8,
+      "category": "shoes",
+      "brand": "Callus",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #9 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Callus",
+        "Callus - Decor District"
+      ],
+      "branchUncertain": false,
+      "order": 82
+    },
+    {
+      "id": "cl-07",
+      "name": "Drip Drops",
+      "area": "La Perle",
+      "region": 8,
+      "category": "casual",
+      "brand": "Drip Drops",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #7 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -1013,
+        1492
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Drip Drops",
+        "Drip Drops - La Perle"
+      ],
+      "branchUncertain": false,
+      "order": 83
+    },
+    {
+      "id": "el-08",
+      "name": "Best Priced Electrical Supplies",
+      "area": "La Perle",
+      "region": 8,
+      "category": "electronics",
+      "brand": "Best Priced Electrical Supplies",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -932,
+        1643
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Best Priced Electrical Supplies",
+        "Best Priced Electrical Supplies - La Perle"
+      ],
+      "branchUncertain": false,
+      "order": 84
+    },
+    {
+      "id": "cand-03",
+      "name": "Defeeted-Fashion Boutik",
+      "area": "La Perle",
+      "region": 8,
+      "category": "extra",
+      "brand": "Defeeted-Fashion Boutik",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Defeeted-Fashion Boutik"
+      ],
+      "branchUncertain": false,
+      "order": 85
+    },
+    {
+      "id": "gun-17",
+      "name": "Zenon's Pawn Shop",
+      "area": "La Perle",
+      "region": 8,
+      "category": "gun",
+      "brand": "Zenon's Pawn Shop",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Zenon's Pawn Shop",
+        "Zenon's Pawn Shop - La Perle"
+      ],
+      "branchUncertain": false,
+      "order": 86
+    },
+    {
+      "id": "mkt-33",
+      "name": "Xero Food Mart",
+      "area": "La Perle",
+      "region": 8,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - La Perle",
+        "Xero Gas",
+        "Xero Gas - La Perle",
+        "Xero Food Mart - La Perle"
+      ],
+      "branchUncertain": false,
+      "order": 87
+    },
+    {
+      "id": "cl-65",
+      "name": "Aline's Thrift Store",
+      "area": "La Perle",
+      "region": 8,
+      "category": "thrift",
+      "brand": "Aline's Thrift Store",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Одежда и аксессуары секонд-хенд. Пункт #65 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Aline's Thrift Store",
+        "Aline's Thrift Store - La Perle"
+      ],
+      "branchUncertain": false,
+      "order": 88
+    },
+    {
+      "id": "mkt-32",
+      "name": "247",
+      "area": "Bayside",
+      "region": 9,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Bayside",
+        "24/7",
+        "247 Gas",
+        "247 - Bayside"
+      ],
+      "branchUncertain": false,
+      "order": 89
+    },
+    {
+      "id": "mkt-34",
+      "name": "RON Stop’N’Snack",
+      "area": "Bayside",
+      "region": 9,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Bayside",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Bayside"
+      ],
+      "branchUncertain": false,
+      "order": 90
+    },
+    {
+      "id": "ex-07",
+      "name": "Dynamix Fitness",
+      "area": "Bayside / Catalan Island",
+      "region": 9,
+      "category": "extra",
+      "brand": "Dynamix Fitness",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Dynamix Fitness"
+      ],
+      "branchUncertain": false,
+      "order": 91
+    },
+    {
+      "id": "el-06",
+      "name": "Cell Phone Zone",
+      "area": "Crosstown",
+      "region": 9,
+      "category": "electronics",
+      "brand": "Cell Phone Zone",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -735,
+        889
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Cell Phone Zone",
+        "Cell Phone Zone - Crosstown"
+      ],
+      "branchUncertain": false,
+      "order": 92
+    },
+    {
+      "id": "cl-06",
+      "name": "Urban Legendz",
+      "area": "Crosstown",
+      "region": 9,
+      "category": "casual",
+      "brand": "Urban Legendz",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #6 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -647,
+        1180
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Urban Legendz",
+        "Urban Legendz - Crosstown"
+      ],
+      "branchUncertain": false,
+      "order": 93
+    },
+    {
+      "id": "el-07",
+      "name": "Electric Boulevard",
+      "area": "Crosstown",
+      "region": 9,
+      "category": "electronics",
+      "brand": "Electric Boulevard",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -382,
+        1563
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Electric Boulevard",
+        "Electric Boulevard - Crosstown"
+      ],
+      "branchUncertain": false,
+      "order": 94
+    },
+    {
+      "id": "gun-14",
+      "name": "Pawn & Gun",
+      "area": "Crosstown",
+      "region": 9,
+      "category": "gun",
+      "brand": "Pawn & Gun",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Pawn & Gun",
+        "Pawn & Gun - Crosstown",
+        "Pawn Gun",
+        "Pawn & Gun - Crosstown"
+      ],
+      "branchUncertain": false,
+      "order": 95
+    },
+    {
+      "id": "mkt-24",
+      "name": "Globe Oil Food Center",
+      "area": "Crosstown",
+      "region": 9,
+      "category": "market",
+      "brand": "Globe Oil",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Globe Oil Food Center",
+        "Globe Oil Food Center - Crosstown",
+        "Globe Oil Gas",
+        "Globe Oil Food Center",
+        "Randy’s Big Gas Mart"
+      ],
+      "branchUncertain": false,
+      "order": 96
+    },
+    {
+      "id": "mkt-27",
+      "name": "Xero Food Mart",
+      "area": "Crosstown",
+      "region": 9,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Crosstown",
+        "Xero Gas",
+        "Xero Gas - Crosstown",
+        "Xero Food Mart - Crosstown"
+      ],
+      "branchUncertain": false,
+      "order": 97
+    },
+    {
+      "id": "gun-13",
+      "name": "Vice City Gun & Pawn",
+      "area": "Rockridge",
+      "region": 9,
+      "category": "gun",
+      "brand": "Vice City Gun & Pawn",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -1251,
+        642
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Vice City Gun & Pawn",
+        "Vice City Gun & Pawn - Rockridge"
+      ],
+      "branchUncertain": false,
+      "order": 98
+    },
+    {
+      "id": "cand-04",
+      "name": "Aniela Fashions",
+      "area": "Rockridge",
+      "region": 9,
+      "category": "extra",
+      "brand": "Aniela Fashions",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Aniela Fashions"
+      ],
+      "branchUncertain": false,
+      "order": 99
+    },
+    {
+      "id": "mkt-30",
+      "name": "Xero Food Mart",
+      "area": "Rockridge",
+      "region": 9,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Rockridge",
+        "Xero Gas",
+        "Xero Gas - Rockridge",
+        "Xero Food Mart - Rockridge"
+      ],
+      "branchUncertain": false,
+      "order": 100
+    },
+    {
+      "id": "mkt-21",
+      "name": "Delgado & Sons",
+      "area": "Balsero",
+      "region": 10,
+      "category": "market",
+      "brand": "Delgado & Sons",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": [
+        -1835,
+        374
+      ],
+      "coordSource": "helpconv",
+      "lookup": [
+        "Delgado & Sons",
+        "Delgado & Sons - Balsero"
+      ],
+      "branchUncertain": false,
+      "order": 101
+    },
+    {
+      "id": "gun-12",
+      "name": "Jackson Firearms",
+      "area": "Balsero",
+      "region": 10,
+      "category": "gun",
+      "brand": "Jackson Firearms",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -1718,
+        423
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Jackson Firearms",
+        "Jackson Firearms - Balsero"
+      ],
+      "branchUncertain": false,
+      "order": 102
+    },
+    {
+      "id": "gun-25",
+      "name": "Griffin Shooting Range",
+      "area": "Balsero",
+      "region": 10,
+      "category": "gun",
+      "brand": "Griffin Shooting Range",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Griffin Shooting Range",
+        "Griffin Shooting Range - Balsero",
+        "Griffin Range"
+      ],
+      "branchUncertain": false,
+      "order": 103
+    },
+    {
+      "id": "mkt-22",
+      "name": "RON Stop’N’Snack",
+      "area": "Balsero 1",
+      "region": 10,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Balsero 1",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Balsero 1"
+      ],
+      "branchUncertain": true,
+      "order": 104
+    },
+    {
+      "id": "mkt-23",
+      "name": "RON Stop’N’Snack",
+      "area": "Balsero 2",
+      "region": 10,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Balsero 2",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Balsero 2"
+      ],
+      "branchUncertain": true,
+      "order": 105
+    },
+    {
+      "id": "gun-16",
+      "name": "Black Eagle",
+      "area": "North Balsero",
+      "region": 10,
+      "category": "gun",
+      "brand": "Black Eagle",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Black Eagle",
+        "Black Eagle - North Balsero"
+      ],
+      "branchUncertain": false,
+      "order": 106
+    },
+    {
+      "id": "cl-46",
+      "name": "Little Cuba Souvenir Store",
+      "area": "Little Cuba",
+      "region": 10,
+      "category": "souvenir",
+      "brand": "Little Cuba Souvenir Store",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #46 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -1220,
+        18
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Little Cuba Souvenir Store",
+        "Little Cuba Souvenir Store - Little Cuba",
+        "Littlecubasouvenir",
+        "Little Cuba Souvenirs"
+      ],
+      "branchUncertain": false,
+      "order": 107
+    },
+    {
+      "id": "el-05",
+      "name": "Super Friki Inc.",
+      "area": "Little Cuba",
+      "region": 10,
+      "category": "electronics",
+      "brand": "Super Friki Inc.",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -1250,
+        284
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Super Friki Inc.",
+        "Super Friki Inc. - Little Cuba"
+      ],
+      "branchUncertain": false,
+      "order": 108
+    },
+    {
+      "id": "cand-16",
+      "name": "Sliders & Sneakers",
+      "area": "Little Cuba",
+      "region": 10,
+      "category": "extra",
+      "brand": "Sliders & Sneakers",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Sliders & Sneakers"
+      ],
+      "branchUncertain": false,
+      "order": 109
+    },
+    {
+      "id": "gun-11",
+      "name": "Martez Empenos",
+      "area": "Little Cuba",
+      "region": 10,
+      "category": "gun",
+      "brand": "Martez Empenos",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Martez Empenos",
+        "Martez Empenos - Little Cuba",
+        "Martez Empeños"
+      ],
+      "branchUncertain": false,
+      "order": 110
+    },
+    {
+      "id": "mkt-18",
+      "name": "RON Stop’N’Snack",
+      "area": "Little Cuba",
+      "region": 10,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Little Cuba",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Little Cuba"
+      ],
+      "branchUncertain": false,
+      "order": 111
+    },
+    {
+      "id": "sh-05",
+      "name": "WHS",
+      "area": "Little Cuba",
+      "region": 10,
+      "category": "shoes",
+      "brand": "WHS",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #5 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "WHS",
+        "WHS - Little Cuba",
+        "We Have Shoes"
+      ],
+      "branchUncertain": false,
+      "order": 112
+    },
+    {
+      "id": "el-18",
+      "name": "Vice City Wireless",
+      "area": "Tisha-Wocka",
+      "region": 10,
+      "category": "electronics",
+      "brand": "Vice City Wireless",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -2766,
+        701
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Vice City Wireless",
+        "Vice City Wireless - Tisha-Wocka"
+      ],
+      "branchUncertain": false,
+      "order": 113
+    },
+    {
+      "id": "el-17",
+      "name": "Gadget Jim's Wholesale Electronics",
+      "area": "Tisha-Wocka",
+      "region": 10,
+      "category": "electronics",
+      "brand": "Gadget Jim's Wholesale Electronics",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -2843,
+        769
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Gadget Jim's Wholesale Electronics",
+        "Gadget Jim's Wholesale Electronics - Tisha-Wocka"
+      ],
+      "branchUncertain": false,
+      "order": 114
+    },
+    {
+      "id": "el-16",
+      "name": "Hard Cell",
+      "area": "Tisha-Wocka",
+      "region": 10,
+      "category": "electronics",
+      "brand": "Hard Cell",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -2770,
+        786
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Hard Cell",
+        "Hard Cell - Tisha-Wocka"
+      ],
+      "branchUncertain": false,
+      "order": 115
+    },
+    {
+      "id": "cl-45",
+      "name": "Dollar Domain",
+      "area": "Tisha-Wocka",
+      "region": 10,
+      "category": "souvenir",
+      "brand": "Dollar Domain",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #45 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Dollar Domain",
+        "Dollar Domain - Tisha-Wocka"
+      ],
+      "branchUncertain": false,
+      "order": 116
+    },
+    {
+      "id": "cl-44",
+      "name": "Souvenir Shop",
+      "area": "Tisha-Wocka",
+      "region": 10,
+      "category": "souvenir",
+      "brand": "Souvenir Shop",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #44 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Souvenir Shop",
+        "Souvenir Shop - Tisha-Wocka"
+      ],
+      "branchUncertain": false,
+      "order": 117
+    },
+    {
+      "id": "cl-04",
+      "name": "Slinger",
+      "area": "Downtown",
+      "region": 11,
+      "category": "casual",
+      "brand": "Slinger",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #4 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -760,
+        -284
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Slinger",
+        "Slinger - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 118
+    },
+    {
+      "id": "cl-18",
+      "name": "Alpha Sports",
+      "area": "Downtown",
+      "region": 11,
+      "category": "sport",
+      "brand": "Alpha Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #18 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -660,
+        -283
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Alpha Sports",
+        "Alpha Sports - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 119
+    },
+    {
+      "id": "el-03",
+      "name": "Electronick",
+      "area": "Downtown",
+      "region": 11,
+      "category": "electronics",
+      "brand": "Electronick",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -772,
+        -282
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Electronick",
+        "Electronick - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 120
+    },
+    {
+      "id": "cl-19",
+      "name": "Endzone",
+      "area": "Downtown",
+      "region": 11,
+      "category": "sport",
+      "brand": "Endzone",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #19 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -171,
+        -106
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Endzone",
+        "Endzone - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 121
+    },
+    {
+      "id": "cl-05",
+      "name": "Suburban",
+      "area": "Downtown",
+      "region": 11,
+      "category": "casual",
+      "brand": "Suburban",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #5 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -546,
+        -38
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Suburban",
+        "Suburban - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 122
+    },
+    {
+      "id": "el-04",
+      "name": "Simply Sound",
+      "area": "Downtown",
+      "region": 11,
+      "category": "electronics",
+      "brand": "Simply Sound",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -857,
+        106
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Simply Sound",
+        "Simply Sound - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 123
+    },
+    {
+      "id": "gun-15",
+      "name": "Quickscope",
+      "area": "Downtown",
+      "region": 11,
+      "category": "gun",
+      "brand": "Quickscope",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Quickscope",
+        "Quickscope - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 124
+    },
+    {
+      "id": "mkt-17",
+      "name": "247",
+      "area": "Downtown",
+      "region": 11,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Downtown",
+        "24/7",
+        "247 Gas",
+        "247 - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 125
+    },
+    {
+      "id": "sh-07",
+      "name": "Podium Sports",
+      "area": "Downtown",
+      "region": 11,
+      "category": "shoes",
+      "brand": "Podium Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #7 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Podium Sports",
+        "Podium Sports - Downtown"
+      ],
+      "branchUncertain": false,
+      "order": 126
+    },
+    {
+      "id": "cl-20",
+      "name": "Eris",
+      "area": "Downtown / Sahara Arena",
+      "region": 11,
+      "category": "sport",
+      "brand": "Eris",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #20 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -204,
+        398
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Eris",
+        "Eris - Downtown / Sahara Arena"
+      ],
+      "branchUncertain": false,
+      "order": 127
+    },
+    {
+      "id": "sh-06",
+      "name": "WHS",
+      "area": "Downtown 1",
+      "region": 11,
+      "category": "shoes",
+      "brand": "WHS",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #6 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "WHS",
+        "WHS - Downtown 1",
+        "We Have Shoes"
+      ],
+      "branchUncertain": true,
+      "order": 128
+    },
+    {
+      "id": "sh-08",
+      "name": "WHS",
+      "area": "Downtown 2",
+      "region": 11,
+      "category": "shoes",
+      "brand": "WHS",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #8 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "WHS",
+        "WHS - Downtown 2",
+        "We Have Shoes"
+      ],
+      "branchUncertain": true,
+      "order": 129
+    },
+    {
+      "id": "cl-56",
+      "name": "Washed Ashore Souvenirs",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Washed Ashore Souvenirs",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #56 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -210,
+        -64
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Washed Ashore Souvenirs",
+        "Washed Ashore Souvenirs - Vice City waterfront",
+        "Washedsouvenirs"
+      ],
+      "branchUncertain": false,
+      "order": 130
+    },
+    {
+      "id": "cl-54",
+      "name": "Knick Knack Paddle Shack",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Knick Knack Paddle Shack",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #54 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -268,
+        -50
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Knick Knack Paddle Shack",
+        "Knick Knack Paddle Shack - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 131
+    },
+    {
+      "id": "cl-55",
+      "name": "Island Gifts",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Island Gifts",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #55 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -266,
+        -45
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Island Gifts",
+        "Island Gifts - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 132
+    },
+    {
+      "id": "cl-53",
+      "name": "Coquina Box",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Coquina Box",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #53 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -278,
+        -44
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Coquina Box",
+        "Coquina Box - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 133
+    },
+    {
+      "id": "cl-52",
+      "name": "Dock Ring Souvenirs",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Dock Ring Souvenirs",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #52 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -306,
+        -16
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Dock Ring Souvenirs",
+        "Dock Ring Souvenirs - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 134
+    },
+    {
+      "id": "cl-51",
+      "name": "Sunshine Sally's",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Sunshine Sally's",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #51 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -310,
+        -7
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Sunshine Sally's",
+        "Sunshine Sally's - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 135
+    },
+    {
+      "id": "cl-49",
+      "name": "Starboard Souvenirs",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Starboard Souvenirs",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #49 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -314,
+        2
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Starboard Souvenirs",
+        "Starboard Souvenirs - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 136
+    },
+    {
+      "id": "cl-50",
+      "name": "Vice Style",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Vice Style",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #50 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -304,
+        5
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Vice Style",
+        "Vice Style - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 137
+    },
+    {
+      "id": "cl-48",
+      "name": "Sea Swell Gifts",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Sea Swell Gifts",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #48 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -308,
+        32
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Sea Swell Gifts",
+        "Sea Swell Gifts - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 138
+    },
+    {
+      "id": "cl-47",
+      "name": "Telegraphe",
+      "area": "Vice City waterfront",
+      "region": 11,
+      "category": "souvenir",
+      "brand": "Telegraphe",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #47 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -318,
+        156
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Telegraphe",
+        "Telegraphe - Vice City waterfront"
+      ],
+      "branchUncertain": false,
+      "order": 139
+    },
+    {
+      "id": "mkt-20",
+      "name": "RON Stop’N’Snack",
+      "area": "Salton",
+      "region": 12,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Salton",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Salton"
+      ],
+      "branchUncertain": false,
+      "order": 140
+    },
+    {
+      "id": "mkt-19",
+      "name": "Xero Food Mart",
+      "area": "Salton",
+      "region": 12,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Salton",
+        "Xero Gas",
+        "Xero Gas - Salton",
+        "Xero Food Mart - Salton"
+      ],
+      "branchUncertain": false,
+      "order": 141
+    },
+    {
+      "id": "gun-10",
+      "name": "Vice City Firearms",
+      "area": "Salton / Tequesta",
+      "region": 12,
+      "category": "gun",
+      "brand": "Vice City Firearms",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -1368,
+        -599
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Vice City Firearms",
+        "Vice City Firearms - Salton / Tequesta"
+      ],
+      "branchUncertain": false,
+      "order": 142
+    },
+    {
+      "id": "gun-09",
+      "name": "Tequesta Guns & Ammo",
+      "area": "Tequesta",
+      "region": 12,
+      "category": "gun",
+      "brand": "Tequesta Guns & Ammo",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": [
+        -1177,
+        -1198
+      ],
+      "coordSource": "helpgun",
+      "lookup": [
+        "Tequesta Guns & Ammo",
+        "Tequesta Guns & Ammo - Tequesta",
+        "Tequesta Guns"
+      ],
+      "branchUncertain": false,
+      "order": 143
+    },
+    {
+      "id": "cl-03",
+      "name": "Slinger",
+      "area": "Tequesta",
+      "region": 12,
+      "category": "casual",
+      "brand": "Slinger",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #3 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -891,
+        -1032
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Slinger",
+        "Slinger - Tequesta"
+      ],
+      "branchUncertain": false,
+      "order": 144
+    },
+    {
+      "id": "el-02",
+      "name": "Tech Point",
+      "area": "Tequesta",
+      "region": 12,
+      "category": "electronics",
+      "brand": "Tech Point",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        -689,
+        -832
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Tech Point",
+        "Tech Point - Tequesta"
+      ],
+      "branchUncertain": false,
+      "order": 145
+    },
+    {
+      "id": "mkt-16",
+      "name": "Xero Food Mart",
+      "area": "Tequesta",
+      "region": 12,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Tequesta",
+        "Xero Gas",
+        "Xero Gas - Tequesta",
+        "Xero Food Mart - Tequesta"
+      ],
+      "branchUncertain": false,
+      "order": 146
+    },
+    {
+      "id": "sh-04",
+      "name": "Podium Sports",
+      "area": "Tequesta",
+      "region": 12,
+      "category": "shoes",
+      "brand": "Podium Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #4 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Podium Sports",
+        "Podium Sports - Tequesta"
+      ],
+      "branchUncertain": false,
+      "order": 147
+    },
+    {
+      "id": "cl-01",
+      "name": "Slinger",
+      "area": "Southside",
+      "region": 12,
+      "category": "casual",
+      "brand": "Slinger",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #1 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -1763,
+        -2424
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Slinger",
+        "Slinger - Southside"
+      ],
+      "branchUncertain": false,
+      "order": 148
+    },
+    {
+      "id": "gun-08",
+      "name": "Phil's Ammu-Nation",
+      "area": "Southside",
+      "region": 12,
+      "category": "gun",
+      "brand": "Phil's Ammu-Nation",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Phil's Ammu-Nation",
+        "Phil's Ammu-Nation - Southside"
+      ],
+      "branchUncertain": false,
+      "order": 149
+    },
+    {
+      "id": "mkt-14",
+      "name": "RON Stop’N’Snack",
+      "area": "Southside",
+      "region": 12,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Southside",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Southside"
+      ],
+      "branchUncertain": false,
+      "order": 150
+    },
+    {
+      "id": "mkt-13",
+      "name": "Xero Food Mart",
+      "area": "Southside",
+      "region": 12,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Food Mart",
+        "Xero Food Mart - Southside",
+        "Xero Gas",
+        "Xero Gas - Southside",
+        "Xero Food Mart - Southside"
+      ],
+      "branchUncertain": false,
+      "order": 151
+    },
+    {
+      "id": "sh-03",
+      "name": "Podium Sports",
+      "area": "Southside",
+      "region": 12,
+      "category": "shoes",
+      "brand": "Podium Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #3 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Podium Sports",
+        "Podium Sports - Southside"
+      ],
+      "branchUncertain": false,
+      "order": 152
+    },
+    {
+      "id": "ex-01",
+      "name": "A1 Fashions",
+      "area": "Southside · El Joven Blvd",
+      "region": 12,
+      "category": "casual",
+      "brand": "A1 Fashions",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Возможная дополнительная точка: проверь, доступна ли покупка.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide",
+        "neon"
+      ],
+      "coord": [
+        -1680,
+        -2092
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "A1 Fashions"
+      ],
+      "branchUncertain": false,
+      "order": 153
+    },
+    {
+      "id": "cl-02",
+      "name": "Slinger",
+      "area": "Peacock Bay",
+      "region": 12,
+      "category": "casual",
+      "brand": "Slinger",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #2 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -1297,
+        -1646
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Slinger",
+        "Slinger - Peacock Bay"
+      ],
+      "branchUncertain": false,
+      "order": 154
+    },
+    {
+      "id": "cl-31",
+      "name": "Nola",
+      "area": "Peacock Bay",
+      "region": 12,
+      "category": "formal",
+      "brand": "Nola",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #31 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        -1307,
+        -1635
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Nola",
+        "Nola - Peacock Bay"
+      ],
+      "branchUncertain": false,
+      "order": 155
+    },
+    {
+      "id": "ex-15",
+      "name": "La Sombrilla",
+      "area": "Washington Beach",
+      "region": 13,
+      "category": "extra",
+      "brand": "La Sombrilla",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "La Sombrilla"
+      ],
+      "branchUncertain": false,
+      "order": 156
+    },
+    {
+      "id": "mkt-35",
+      "name": "247",
+      "area": "Washington Beach",
+      "region": 13,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Washington Beach",
+        "24/7",
+        "247 Gas",
+        "247 - Washington Beach"
+      ],
+      "branchUncertain": false,
+      "order": 157
+    },
+    {
+      "id": "mkt-36",
+      "name": "RON Stop’N’Snack",
+      "area": "Washington Beach",
+      "region": 13,
+      "category": "market",
+      "brand": "RON",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "RON Stop’N’Snack",
+        "RON Stop’N’Snack - Washington Beach",
+        "Ron Gas",
+        "Ron Stop N Snack",
+        "Ron Stop’N’Snack - Washington Beach"
+      ],
+      "branchUncertain": false,
+      "order": 158
+    },
+    {
+      "id": "mkt-59",
+      "name": "Xero Gas",
+      "area": "Washington Beach",
+      "region": 13,
+      "category": "market",
+      "brand": "Xero",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Xero Gas",
+        "Xero Gas - Washington Beach",
+        "Xero Gas",
+        "Xero Gas - Washington Beach",
+        "Xero Food Mart - Washington Beach"
+      ],
+      "branchUncertain": false,
+      "order": 159
+    },
+    {
+      "id": "cl-27",
+      "name": "Endzone",
+      "area": "Washington Beach",
+      "region": 13,
+      "category": "sport",
+      "brand": "Endzone",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #27 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Endzone",
+        "Endzone - Washington Beach"
+      ],
+      "branchUncertain": true,
+      "order": 160
+    },
+    {
+      "id": "cand-12",
+      "name": "Shoe Box Outlet",
+      "area": "Huevo St · Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Shoe Box Outlet",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Shoe Box Outlet"
+      ],
+      "branchUncertain": false,
+      "order": 161
+    },
+    {
+      "id": "cl-57",
+      "name": "Coastal Souvenirs",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "souvenir",
+      "brand": "Coastal Souvenirs",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #57 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1809,
+        512
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Coastal Souvenirs",
+        "Coastal Souvenirs - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 162
+    },
+    {
+      "id": "el-13",
+      "name": "Aural Expert",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "electronics",
+      "brand": "Aural Expert",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        1573,
+        520
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Aural Expert",
+        "Aural Expert - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 163
+    },
+    {
+      "id": "cl-58",
+      "name": "De'luge Swimwear",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "souvenir",
+      "brand": "De'luge Swimwear",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #58 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1859,
+        857
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "De'luge Swimwear",
+        "De'luge Swimwear - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 164
+    },
+    {
+      "id": "el-12",
+      "name": "ACPC",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "electronics",
+      "brand": "ACPC",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        1774,
+        904
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "ACPC",
+        "ACPC - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 165
+    },
+    {
+      "id": "el-11",
+      "name": "Easy Electronics",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "electronics",
+      "brand": "Easy Electronics",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        1834,
+        1202
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Easy Electronics",
+        "Easy Electronics - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 166
+    },
+    {
+      "id": "cl-61",
+      "name": "Gifts A GoGo",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "souvenir",
+      "brand": "Gifts A GoGo",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #61 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1688,
+        1250
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Gifts A GoGo",
+        "Gifts A GoGo - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 167
+    },
+    {
+      "id": "cl-62",
+      "name": "Beach Please",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "souvenir",
+      "brand": "Beach Please",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #62 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1571,
+        1302
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Beach Please",
+        "Beach Please - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 168
+    },
+    {
+      "id": "cl-59",
+      "name": "Larry's Lagoon",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "souvenir",
+      "brand": "Larry's Lagoon",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #59 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1838,
+        1305
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Larry's Lagoon",
+        "Larry's Lagoon - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 169
+    },
+    {
+      "id": "el-10",
+      "name": "Beta Audio and Electronics",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "electronics",
+      "brand": "Beta Audio and Electronics",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        1789,
+        1314
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Beta Audio and Electronics",
+        "Beta Audio and Electronics - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 170
+    },
+    {
+      "id": "el-09",
+      "name": "Tech Point",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "electronics",
+      "brand": "Tech Point",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": [
+        1447,
+        1316
+      ],
+      "coordSource": "helpelec",
+      "lookup": [
+        "Tech Point",
+        "Tech Point - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 171
+    },
+    {
+      "id": "cl-11",
+      "name": "Slinger",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "casual",
+      "brand": "Slinger",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #11 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1672,
+        1350
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Slinger",
+        "Slinger - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 172
+    },
+    {
+      "id": "cl-60",
+      "name": "Waves",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "souvenir",
+      "brand": "Waves",
+      "core": true,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Пляжная одежда, сувенирные вещи и аксессуары. Пункт #60 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl",
+        "neon"
+      ],
+      "coord": [
+        1839,
+        1358
+      ],
+      "coordSource": "neon",
+      "lookup": [
+        "Waves",
+        "Waves - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 173
+    },
+    {
+      "id": "mkt-38",
+      "name": "247",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - Ocean Beach",
+        "24/7",
+        "247 Gas",
+        "247 - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 174
+    },
+    {
+      "id": "mkt-37",
+      "name": "A&L Surf Mart",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "market",
+      "brand": "A&L Surf Mart",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "A&L Surf Mart",
+        "A&L Surf Mart - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 175
+    },
+    {
+      "id": "mkt-39",
+      "name": "LTD Food Mart",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "market",
+      "brand": "LTD",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "LTD Food Mart",
+        "LTD Food Mart - Ocean Beach",
+        "LTD Gas",
+        "LTD Gas - Ocean Beach"
+      ],
+      "branchUncertain": false,
+      "order": 176
+    },
+    {
+      "id": "sh-12",
+      "name": "WHS",
+      "area": "Ocean Beach",
+      "region": 13,
+      "category": "shoes",
+      "brand": "WHS",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #12 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "WHS",
+        "WHS - Ocean Beach",
+        "We Have Shoes"
+      ],
+      "branchUncertain": false,
+      "order": 177
+    },
+    {
+      "id": "gun-19",
+      "name": "Prestige Firearms",
+      "area": "Ocean Beach / Oldby Island",
+      "region": 13,
+      "category": "gun",
+      "brand": "Prestige Firearms",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Проверь витрину одежды и аксессуаров; заодно именные варианты оружия. Носимые вещи указаны в каталогах.",
+      "sources": [
+        "guns",
+        "town",
+        "guntown",
+        "gun2",
+        "helpgun"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Prestige Firearms",
+        "Prestige Firearms - Ocean Beach / Oldby Island"
+      ],
+      "branchUncertain": false,
+      "order": 178
+    },
+    {
+      "id": "cl-12",
+      "name": "Mid",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "casual",
+      "brand": "Mid",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #12 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Mid",
+        "Mid - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 179
+    },
+    {
+      "id": "cl-13",
+      "name": "This / That",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "casual",
+      "brand": "This / That",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #13 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "This / That",
+        "This / That - Ocean Beach 1",
+        "Thisthat",
+        "This That"
+      ],
+      "branchUncertain": true,
+      "order": 180
+    },
+    {
+      "id": "cl-33",
+      "name": "Ferruccio Tucci",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "formal",
+      "brand": "Ferruccio Tucci",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #33 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Ferruccio Tucci",
+        "Ferruccio Tucci - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 181
+    },
+    {
+      "id": "cl-32",
+      "name": "Nola",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "formal",
+      "brand": "Nola",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #32 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Nola",
+        "Nola - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 182
+    },
+    {
+      "id": "sh-10",
+      "name": "Callus",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "shoes",
+      "brand": "Callus",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #10 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Callus",
+        "Callus - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 183
+    },
+    {
+      "id": "sh-11",
+      "name": "Podium Sports",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "shoes",
+      "brand": "Podium Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #11 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Podium Sports",
+        "Podium Sports - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 184
+    },
+    {
+      "id": "cl-21",
+      "name": "Alpha Sports",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "sport",
+      "brand": "Alpha Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #21 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Alpha Sports",
+        "Alpha Sports - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 185
+    },
+    {
+      "id": "cl-22",
+      "name": "Endzone",
+      "area": "Ocean Beach 1",
+      "region": 13,
+      "category": "sport",
+      "brand": "Endzone",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #22 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Endzone",
+        "Endzone - Ocean Beach 1"
+      ],
+      "branchUncertain": true,
+      "order": 186
+    },
+    {
+      "id": "cl-14",
+      "name": "Mid",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "casual",
+      "brand": "Mid",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #14 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Mid",
+        "Mid - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 187
+    },
+    {
+      "id": "cl-15",
+      "name": "This / That",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "casual",
+      "brand": "This / That",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Повседневные вещи, аксессуары. Пункт #15 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "This / That",
+        "This / That - Ocean Beach 2",
+        "Thisthat",
+        "This That"
+      ],
+      "branchUncertain": true,
+      "order": 188
+    },
+    {
+      "id": "cl-35",
+      "name": "Ferruccio Tucci",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "formal",
+      "brand": "Ferruccio Tucci",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #35 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Ferruccio Tucci",
+        "Ferruccio Tucci - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 189
+    },
+    {
+      "id": "cl-34",
+      "name": "Nola",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "formal",
+      "brand": "Nola",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Классические и вечерние вещи. Пункт #34 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Nola",
+        "Nola - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 190
+    },
+    {
+      "id": "sh-13",
+      "name": "Callus",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "shoes",
+      "brand": "Callus",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #13 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Callus",
+        "Callus - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 191
+    },
+    {
+      "id": "sh-14",
+      "name": "Podium Sports",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "shoes",
+      "brand": "Podium Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Пункт #14 в гайде PowerPyx. Проверь весь ассортимент и расцветки; у некоторых филиалов каталог может отличаться.",
+      "sources": [
+        "shoes",
+        "guide",
+        "helpcl",
+        "fits"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Podium Sports",
+        "Podium Sports - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 192
+    },
+    {
+      "id": "cl-23",
+      "name": "Alpha Sports",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "sport",
+      "brand": "Alpha Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #23 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Alpha Sports",
+        "Alpha Sports - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 193
+    },
+    {
+      "id": "cl-24",
+      "name": "Endzone",
+      "area": "Ocean Beach 2",
+      "region": 13,
+      "category": "sport",
+      "brand": "Endzone",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #24 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Endzone",
+        "Endzone - Ocean Beach 2"
+      ],
+      "branchUncertain": true,
+      "order": 194
+    },
+    {
+      "id": "cl-25",
+      "name": "Alpha Sports",
+      "area": "Ocean Beach 3",
+      "region": 13,
+      "category": "sport",
+      "brand": "Alpha Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #25 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Alpha Sports",
+        "Alpha Sports - Ocean Beach 3"
+      ],
+      "branchUncertain": true,
+      "order": 195
+    },
+    {
+      "id": "cl-26",
+      "name": "Alpha Sports",
+      "area": "Ocean Beach 4",
+      "region": 13,
+      "category": "sport",
+      "brand": "Alpha Sports",
+      "core": true,
+      "branch": true,
+      "check": false,
+      "edition": false,
+      "note": "Спортивные вещи, обувь, аксессуары. Пункт #26 в гайде PowerPyx.",
+      "sources": [
+        "clothes",
+        "ops",
+        "guide",
+        "townmap",
+        "helpcl"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Alpha Sports",
+        "Alpha Sports - Ocean Beach 4"
+      ],
+      "branchUncertain": true,
+      "order": 196
+    },
+    {
+      "id": "cand-05",
+      "name": "Beach Fashion",
+      "area": "Ocean Beach East",
+      "region": 13,
+      "category": "extra",
+      "brand": "Beach Fashion",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Beach Fashion"
+      ],
+      "branchUncertain": false,
+      "order": 197
+    },
+    {
+      "id": "cand-06",
+      "name": "Fashion Flare",
+      "area": "Ocean Beach East",
+      "region": 13,
+      "category": "extra",
+      "brand": "Fashion Flare",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Fashion Flare"
+      ],
+      "branchUncertain": false,
+      "order": 198
+    },
+    {
+      "id": "cand-07",
+      "name": "Dream Shoes",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Dream Shoes",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Dream Shoes"
+      ],
+      "branchUncertain": false,
+      "order": 199
+    },
+    {
+      "id": "cand-11",
+      "name": "Frills & Fancy Costume Shop",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Frills & Fancy Costume Shop",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Frills & Fancy Costume Shop"
+      ],
+      "branchUncertain": false,
+      "order": 200
+    },
+    {
+      "id": "cand-09",
+      "name": "Marian's Fashion",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Marian's Fashion",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Marian's Fashion"
+      ],
+      "branchUncertain": false,
+      "order": 201
+    },
+    {
+      "id": "cand-10",
+      "name": "Misty's Boutique",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Misty's Boutique",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Misty's Boutique"
+      ],
+      "branchUncertain": false,
+      "order": 202
+    },
+    {
+      "id": "cand-14",
+      "name": "Touch Wood Skate Store",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Touch Wood Skate Store",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Touch Wood Skate Store"
+      ],
+      "branchUncertain": false,
+      "order": 203
+    },
+    {
+      "id": "cand-15",
+      "name": "William's Sportswear",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "William's Sportswear",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "William's Sportswear"
+      ],
+      "branchUncertain": false,
+      "order": 204
+    },
+    {
+      "id": "cand-13",
+      "name": "Wipeout Surf Store",
+      "area": "Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Wipeout Surf Store",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Wipeout Surf Store"
+      ],
+      "branchUncertain": false,
+      "order": 205
+    },
+    {
+      "id": "cand-08",
+      "name": "Dream Shoes",
+      "area": "Shorefront Ave · Ocean Beach West",
+      "region": 13,
+      "category": "extra",
+      "brand": "Dream Shoes",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Отмечен как торговая вывеска / место на карте. Покупаемый ассортимент не подтверждён; проверять опционально.",
+      "sources": [
+        "townmap",
+        "shopmap"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Dream Shoes"
+      ],
+      "branchUncertain": false,
+      "order": 206
+    },
+    {
+      "id": "mkt-04",
+      "name": "Poppers Convenience Store",
+      "area": "Mariana County",
+      "region": 14,
+      "category": "market",
+      "brand": "Poppers Convenience Store",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Poppers Convenience Store",
+        "Poppers Convenience Store - Mariana County"
+      ],
+      "branchUncertain": false,
+      "order": 207
+    },
+    {
+      "id": "ex-08",
+      "name": "Ajax Gym",
+      "area": "Vice City",
+      "region": 14,
+      "category": "extra",
+      "brand": "Ajax Gym",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Ajax Gym"
+      ],
+      "branchUncertain": false,
+      "order": 208
+    },
+    {
+      "id": "ex-09",
+      "name": "Venus Fitness",
+      "area": "Vice City",
+      "region": 14,
+      "category": "extra",
+      "brand": "Venus Fitness",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Venus Fitness"
+      ],
+      "branchUncertain": false,
+      "order": 209
+    },
+    {
+      "id": "ex-04",
+      "name": "Vice Vinyl",
+      "area": "Vice City",
+      "region": 14,
+      "category": "extra",
+      "brand": "Vice Vinyl",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Vice Vinyl"
+      ],
+      "branchUncertain": false,
+      "order": 210
+    },
+    {
+      "id": "mkt-31",
+      "name": "Blessed Food Market",
+      "area": "Vice-Dale County",
+      "region": 14,
+      "category": "market",
+      "brand": "Blessed Food Market",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Blessed Food Market",
+        "Blessed Food Market - Vice-Dale County",
+        "Blessed Market"
+      ],
+      "branchUncertain": false,
+      "order": 211
+    },
+    {
+      "id": "mkt-28",
+      "name": "Emilio's Auto Center Food Store",
+      "area": "Vice-Dale County",
+      "region": 14,
+      "category": "market",
+      "brand": "Emilio's Auto Center Food Store",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Emilio's Auto Center Food Store",
+        "Emilio's Auto Center Food Store - Vice-Dale County",
+        "Emilio's Auto Center"
+      ],
+      "branchUncertain": false,
+      "order": 212
+    },
+    {
+      "id": "mkt-25",
+      "name": "Hugo's Quick-Mart",
+      "area": "Vice-Dale County",
+      "region": 14,
+      "category": "market",
+      "brand": "Hugo's Quick-Mart",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Hugo's Quick-Mart",
+        "Hugo's Quick-Mart - Vice-Dale County"
+      ],
+      "branchUncertain": false,
+      "order": 213
+    },
+    {
+      "id": "mkt-29",
+      "name": "Rico's Convenience Store",
+      "area": "Vice-Dale County",
+      "region": 14,
+      "category": "market",
+      "brand": "Rico's Convenience Store",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Rico's Convenience Store",
+        "Rico's Convenience Store - Vice-Dale County"
+      ],
+      "branchUncertain": false,
+      "order": 214
+    },
+    {
+      "id": "mkt-26",
+      "name": "XYZ Market",
+      "area": "Vice-Dale County",
+      "region": 14,
+      "category": "market",
+      "brand": "XYZ Market",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "XYZ Market",
+        "XYZ Market - Vice-Dale County"
+      ],
+      "branchUncertain": false,
+      "order": 215
+    },
+    {
+      "id": "mkt-15",
+      "name": "247",
+      "area": "West Vice-Dale County",
+      "region": 14,
+      "category": "market",
+      "brand": "247",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Наличие одежды именно в этом филиале требует проверки.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "247",
+        "247 - West Vice-Dale County",
+        "24/7",
+        "247 Gas",
+        "247 - West Vice-Dale County"
+      ],
+      "branchUncertain": false,
+      "order": 216
+    },
+    {
+      "id": "ex-17",
+      "name": "The Rusty Anchor",
+      "area": "Второй филиал · район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "The Rusty Anchor",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Возможная дополнительная точка: проверь, доступна ли покупка.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "The Rusty Anchor"
+      ],
+      "branchUncertain": true,
+      "order": 217
+    },
+    {
+      "id": "el-19",
+      "name": "Re:Pear",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "electronics",
+      "brand": "Re:Pear",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Наушники и другие носимые аксессуары; чехлы телефона отдельно. Уточни точку и ассортимент.",
+      "sources": [
+        "electronics",
+        "helpelec",
+        "town"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Re:Pear",
+        "Re:Pear - Район уточнить"
+      ],
+      "branchUncertain": false,
+      "order": 218
+    },
+    {
+      "id": "ex-12",
+      "name": "Dirt Merchants",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Dirt Merchants",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Dirt Merchants"
+      ],
+      "branchUncertain": false,
+      "order": 219
+    },
+    {
+      "id": "ex-14",
+      "name": "Discount Sunglasses",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Discount Sunglasses",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Discount Sunglasses"
+      ],
+      "branchUncertain": false,
+      "order": 220
+    },
+    {
+      "id": "ex-10",
+      "name": "Frontier Adventure Golf",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Frontier Adventure Golf",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Frontier Adventure Golf"
+      ],
+      "branchUncertain": false,
+      "order": 221
+    },
+    {
+      "id": "ex-13",
+      "name": "Hollow Earth Stall",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Hollow Earth Stall",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Hollow Earth Stall"
+      ],
+      "branchUncertain": false,
+      "order": 222
+    },
+    {
+      "id": "ex-11",
+      "name": "King Gator Adventure Golf",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "King Gator Adventure Golf",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "В каталоге указан мерч или носимые предметы. Проверь ассортимент, включая вещи для обоих героев.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "King Gator Adventure Golf"
+      ],
+      "branchUncertain": false,
+      "order": 223
+    },
+    {
+      "id": "mkt-62",
+      "name": "Galina Ballet Opera House Deli",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "market",
+      "brand": "Galina Ballet Opera House Deli",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Galina Ballet Opera House Deli",
+        "Galina Ballet Opera House Deli - Район уточнить"
+      ],
+      "branchUncertain": false,
+      "order": 224
+    },
+    {
+      "id": "mkt-61",
+      "name": "Mamma B's Homemade Wine",
+      "area": "Район уточнить",
+      "region": 14,
+      "category": "market",
+      "brand": "Mamma B's Homemade Wine",
+      "core": false,
+      "branch": false,
+      "check": false,
+      "edition": false,
+      "note": "Маски, очки, головные уборы или другой ассортимент по каталогу сети; проверь в магазине. Название есть в каталоге носимых предметов.",
+      "sources": [
+        "conv",
+        "fuel",
+        "town",
+        "vice",
+        "helpconv"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Mamma B's Homemade Wine",
+        "Mamma B's Homemade Wine - Район уточнить"
+      ],
+      "branchUncertain": false,
+      "order": 225
+    },
+    {
+      "id": "ex-18",
+      "name": "Shiners Leonida",
+      "area": "Филиал 1 · район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Shiners Leonida",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Возможная дополнительная точка: проверь, доступна ли покупка.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Shiners Leonida"
+      ],
+      "branchUncertain": true,
+      "order": 226
+    },
+    {
+      "id": "ex-19",
+      "name": "Shiners Leonida",
+      "area": "Филиал 2 · район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Shiners Leonida",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Возможная дополнительная точка: проверь, доступна ли покупка.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Shiners Leonida"
+      ],
+      "branchUncertain": true,
+      "order": 227
+    },
+    {
+      "id": "ex-20",
+      "name": "Shiners Leonida",
+      "area": "Филиал 3 · район уточнить",
+      "region": 14,
+      "category": "extra",
+      "brand": "Shiners Leonida",
+      "core": false,
+      "branch": false,
+      "check": true,
+      "edition": false,
+      "note": "Возможная дополнительная точка: проверь, доступна ли покупка.",
+      "sources": [
+        "town",
+        "vice",
+        "fits",
+        "townmap",
+        "guide"
+      ],
+      "coord": null,
+      "coordSource": null,
+      "lookup": [
+        "Shiners Leonida"
+      ],
+      "branchUncertain": true,
+      "order": 228
+    }
+  ]
+}
