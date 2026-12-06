@@ -1,6 +1,6 @@
 'use strict';
 const SCOPE=self.registration.scope;
-const CACHE='gta6-tracker-v5.2-map3:'+SCOPE;
+const CACHE='gta6-tracker-v5.3-map4:'+SCOPE;
 const TILE_CACHE='gta6-tracker-map-gtadb-7c64dae:'+SCOPE;
 const ROOT=new URL('./map/gtadb/',SCOPE).href;
 const MANIFEST=ROOT+'manifest.json';
@@ -10,7 +10,7 @@ const PACK_INDEX=PACK_ROOT+'index.json';
 const GRAPH=new URL('./map/road-graph.json',SCOPE).href;
 let packIndexPromise=null;
 const packBlobs=new Map();
-const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./coordinates.json','./map-offline.js','./route-worker.js'];
+const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./coordinates.json','./map-offline.js','./route-worker.js','./map/reference-landmarks.json'];
 const OVERVIEW=Array.from({length:12},(_,i)=>'./map/gtadb/0/0,'+Math.floor(i/3)+','+(i%3)+'.jpg');
 const MAX_TILES=320;
 self.addEventListener('install',e=>e.waitUntil((async()=>{

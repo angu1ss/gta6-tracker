@@ -22,15 +22,19 @@ for attempt in range(12):
             data=get(f"icon-{n}.png")
             assert data[:8]==b"\x89PNG\r\n\x1a\n" and struct.unpack(">II",data[16:24])==(n,n)
         t=json.loads(get("map/gtadb/manifest.json"))
-        assert t["maxNativeZoom"]==(6 if version=="5.2" else 5)
+        assert t["maxNativeZoom"]==(6 if tuple(map(int,version.split("."))) >= (5,2) else 5)
         image=get("map/gtadb/0/0,1,1.jpg")
         assert hashlib.sha1(b"blob "+str(len(image)).encode()+b"\0"+image).hexdigest()=="85b6296d8ee332a0f57541eb1789c335c36741e3"
-        if version=="5.2":
+        if tuple(map(int,version.split("."))) >= (5,2):
             p=json.loads(get("map/offline/index.json"))
             assert p["tileCount"]==31022 and p["maxNativeZoom"]==6
             c=p["chunks"][0];data=get("map/offline/"+c["file"])
             assert len(data)==c["bytes"] and hashlib.sha256(data).hexdigest()==c["sha256"]
             g=json.loads(get("map/road-graph.json"));assert g["stats"]["nodes"]>150000
+        if tuple(map(int,version.split("."))) >= (5,3):
+            refs=json.loads(get("map/reference-landmarks.json"))
+            assert refs["sourceBlob"]=="655bad52671a0be5705436d61383ef1b937a57f2" and len(refs["points"])==5648
+            assert 'mapReferenceDialog' in index
         print("Verified public PWA",version,BASE,flush=True)
         break
     except Exception as e:
