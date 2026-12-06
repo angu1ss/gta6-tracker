@@ -55,6 +55,6 @@ test('manifest and every advertised tile are present and JPEG',()=>{
 test('PWA remains relative, cache version upgraded',()=>{
   const m=JSON.parse(read('manifest.webmanifest'));
   assert.equal(m.start_url,'./');assert.equal(m.scope,'./');
-  assert.match(read('sw.js'),/gta6-tracker-v5\.1-map2/);
+  assert.match(read('sw.js'),/gta6-tracker-v5\.2-map3/);
   assert.match(read('sw.js'),/MAX_TILES=320/);
 });
