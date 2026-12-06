@@ -13,3 +13,7 @@ The public GIS repository documents a georeferenced numeric DEM but does not pub
 
 ## Tests
 Static data tests and browser smoke (Chromium, iPhone WebKit, iPad WebKit), including reference search, candidate import, coordinate jump and offline reference access. Public HTTP and activated SW checks run from main after publication. Real device/in-game visual checks remain user acceptance.
+
+## Local 3D terrain preview
+
+Experimental WebGL renderer builds actual indexed height geometry from a user-imported, georeferenced local DEM JSON. The map overview is draped as texture, with rotation, pitch, zoom, vertical scale and a selected marker when inside coverage. No dataset from the game is bundled; no files are uploaded or retained across page reload. No building geometry. The converter and format are documented in [MAP-TERRAIN.md](MAP-TERRAIN.md). Tests use clearly synthetic fixtures; actual elevation accuracy remains unverified.

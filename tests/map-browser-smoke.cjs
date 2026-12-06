@@ -5,7 +5,7 @@ const {chromium,webkit,devices}=require('playwright');
 const url='http://127.0.0.1:8765/gta6-tracker/';
 const out='test-artifacts';
 async function smoke(engine,name,options,offline){
-  const browser=await engine.launch({headless:true});
+  const browser=await engine.launch({headless:true,...(engine===chromium?{args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']}: {})});
   const context=await browser.newContext(options);
   const page=await context.newPage(),errors=[],tileResponses=[];
   page.on('pageerror',err=>errors.push(err.message));
@@ -81,7 +81,32 @@ async function smoke(engine,name,options,offline){
     await page.locator('#mapPinName').fill('CI personal marker');
     await page.locator('#mapPinForm button[type=submit]').click();
     assert.match(await page.locator('#mapSelected h3').innerText(),/CI personal marker/);
-    await page.locator('#map3DOpen').click();await page.locator('#map3DDialog').waitFor({state:'visible'});await page.locator('#map3DClose').click();
+    await page.locator('#map3DOpen').click();
+    await page.locator('#mapTerrainOpen').click();
+    await page.locator('#mapTerrainDialog').waitFor({state:'visible'});
+    const fixture={schema:1,crs:'game-xy-m',rowOrder:'north-to-south',source:'SYNTHETIC TEST ONLY',width:5,height:5,extent:[-8000,-8000,4000,8000],heights:Array.from({length:25},(_,i)=>[0,50,100,50,0][i%5]+[0,100,800,100,0][Math.floor(i/5)])};
+    await page.locator('#terrainFile').setInputFiles({name:'synthetic-dem.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(fixture))});
+    await page.waitForFunction(()=>/Рельеф построен|Не удалось открыть DEM/.test(document.getElementById('terrainStatus').textContent),{},{timeout:20000});
+    const terrainState=await page.locator('#terrainStatus').innerText();
+    if(terrainState.includes('Рельеф построен')){
+      await page.waitForFunction(()=>document.getElementById('terrainCanvas').dataset.rendered==='true',{},{timeout:30000});
+      assert.match(await page.locator('#terrainInfo').innerText(),/32 треугольников/);
+      await page.locator('#terrainYaw').evaluate(e=>{e.value=60;e.dispatchEvent(new Event('input',{bubbles:true}))});
+      await page.locator('#terrainCanvas').screenshot({path:out+'/'+name+'-synthetic-terrain.png'});
+      await page.locator('#terrainClose').click();
+      await page.locator('#map3DOpen').click();await page.locator('#mapTerrainOpen').click();
+      await page.locator('#terrainView').waitFor({state:'visible'});
+      await page.locator('#terrainForget').click();
+      assert.equal(await page.locator('#terrainStatus').innerText(),'Файл не выбран.');
+      console.log(name+': synthetic DEM WebGL rendered');
+    }else{
+      assert.notEqual(engine,chromium,'Chromium must render synthetic terrain: '+terrainState);
+      assert.match(terrainState,/WebGL недоступен/);
+      console.log(name+': WebGL unavailable in CI; explicit 2D fallback verified');
+    }
+    await page.locator('#terrainFile').setInputFiles({name:'invalid-dem.json',mimeType:'application/json',buffer:Buffer.from('{}')});
+    await page.waitForFunction(()=>document.getElementById('terrainStatus').textContent.includes('Неверная сетка DEM'));
+    await page.locator('#terrainClose').click();
     if(offline){
       await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:30000});
       const sw=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return {scope:r.scope,state:r.active?.state,manifest:await (await fetch('./manifest.webmanifest')).json()}});

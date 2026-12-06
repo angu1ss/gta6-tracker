@@ -34,7 +34,8 @@ for attempt in range(12):
         if tuple(map(int,version.split("."))) >= (5,3):
             refs=json.loads(get("map/reference-landmarks.json"))
             assert refs["sourceBlob"]=="655bad52671a0be5705436d61383ef1b937a57f2" and len(refs["points"])==5648
-            assert 'mapReferenceDialog' in index
+            assert 'mapReferenceDialog' in index and 'mapTerrainDialog' in index
+            assert 'TerrainCore' in get('map-terrain.js').decode('utf-8')
         print("Verified public PWA",version,BASE,flush=True)
         break
     except Exception as e:

@@ -24,7 +24,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Static checks
-        run: node --test tests/map-basemap.test.cjs tests/map-data-v52.test.cjs tests/map-tools-v53.test.cjs
+        run: node --test tests/map-basemap.test.cjs tests/map-data-v52.test.cjs tests/map-tools-v53.test.cjs tests/map-terrain.test.cjs
+      - name: Test local DEM converter
+        run: |
+          python3 -m venv "$RUNNER_TEMP/terrain-venv"
+          "$RUNNER_TEMP/terrain-venv/bin/pip" install Pillow==11.3.0
+          "$RUNNER_TEMP/terrain-venv/bin/python" tests/test_convert_dem.py
       - name: Install pinned browser test runner
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1

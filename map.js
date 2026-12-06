@@ -133,6 +133,11 @@ function addReferenceCandidate(target,p){
   db.geo.imports[row.c.id]=[...old,candidate];save();$('mapReferenceDialog').close();
   $('mapAlternatives').checked=true;clearReference();refreshMap();focusItem(row.type,row.c.id,key,true);toast('Кандидат добавлен; основная точка не менялась');
 }
+window.GTA6TerrainFocus=()=>{
+  const selected=S.selected,row=selected&&S.rows.find(r=>r.type===selected.type&&r.c.id===selected.id);
+  const p=R.focus||row&&selectedPoint(row.type,row.c,selected.key);
+  return p&&coordOk([p.x,p.y])?{x:p.x,y:p.y,name:R.focus?refTitle(R.focus):row.c.name}:null;
+};
 $('mapReferenceOpen').onclick=()=>openReference();
 $('mapRefClose').onclick=()=>$('mapReferenceDialog').close();
 $('mapRefQuery').oninput=()=>refResults();
