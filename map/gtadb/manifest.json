@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "https://github.com/rolux/gtadb.org",
+  "sourceCommit": "7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1",
+  "tileSet": "day",
+  "tileSize": 256,
+  "maxNativeZoom": 0,
+  "tileCount": 12,
+  "ranges": [
+    [
+      0,
+      0,
+      2,
+      3
+    ]
+  ],
+  "extent": [
+    -16384,
+    -16384,
+    16384,
+    16384
+  ],
+  "license": "CC BY 4.0 as declared by upstream; game artwork © Rockstar Games / Take-Two",
+  "format": "jpg",
+  "changes": "Unmodified JPEG tiles; relocated to map/gtadb."
+}
