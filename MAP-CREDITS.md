@@ -25,3 +25,7 @@ The v4.2 location layer is retained unchanged. See `coordinates.json`, `coordina
 ## Road routing (beta)
 
 Open GTA 6 Map, fbritoferreira and contributors — CC BY 4.0. [Pinned roads.json](https://github.com/fbritoferreira/gta6/blob/1e347d159fd62836c20570d41040883e3fcb62a9/public/data/roads.json) (blob 65335c8a20244e2fb1b3f9ea6fe6744b51f4b0b0). Projected into game meters, quantized to 4 m vertices, undirected adjacency graph; not game GPS. Offline blocks contain unchanged GTADB JPEG bytes. See MAP-V5.2.md for restrictions.
+
+## Reference catalogue (v5.3)
+
+GTA VI Landmarks Data — GTADB.ORG and contributors, [CC BY 4.0](https://github.com/rolux/gtadb.org/blob/7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1/LICENSE-DATA). [Pinned source](https://github.com/rolux/gtadb.org/blob/7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1/map/data/6/landmarks.json), blob 655bad52671a0be5705436d61383ef1b937a57f2. Normalized to stable IDs, game X/Y rounded to metres, names and tags; missing positions excluded. No photos or real-world coordinates copied. Reference positions remain approximate and separate from user progression.

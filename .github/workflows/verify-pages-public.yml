@@ -1,9 +1,10 @@
 name: Verify public GitHub Pages PWA
 on:
   push:
-    branches: [main, feature/v5.2-offline-routing]
+    branches: [main]
     paths:
       - 'index.html'
+      - 'VERSION'
       - '.github/workflows/verify-pages-public.yml'
       - 'tools/verify_public_pages.py'
       - 'tests/public-pwa-smoke.cjs'
@@ -19,7 +20,7 @@ jobs:
       - name: Check public website and PWA assets, not repository files
         shell: bash
         run: |
-          if [ "$GITHUB_REF_NAME" = main ]; then version=5.2; else version=5.1; fi
+          version="$(tr -d '\r\n' < VERSION)"
           python3 tools/verify_public_pages.py "$version"
       - name: Install public-browser verifier
         run: |
@@ -28,5 +29,5 @@ jobs:
       - name: Verify actual public service worker and install manifest in Chromium
         shell: bash
         run: |
-          if [ "$GITHUB_REF_NAME" = main ]; then version=5.2; else version=5.1; fi
+          version="$(tr -d '\r\n' < VERSION)"
           node tests/public-pwa-smoke.cjs "$version"

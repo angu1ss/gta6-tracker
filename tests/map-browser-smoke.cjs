@@ -5,7 +5,7 @@ const {chromium,webkit,devices}=require('playwright');
 const url='http://127.0.0.1:8765/gta6-tracker/';
 const out='test-artifacts';
 async function smoke(engine,name,options,offline){
-  const browser=await engine.launch({headless:true});
+  const browser=await engine.launch({headless:true,...(engine===chromium?{args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']}: {})});
   const context=await browser.newContext(options);
   const page=await context.newPage(),errors=[],tileResponses=[];
   page.on('pageerror',err=>errors.push(err.message));
@@ -35,6 +35,30 @@ async function smoke(engine,name,options,offline){
     assert.match(await page.locator('#mapSelected h3').innerText(),/Big Shots/);
     await waitGame();
     await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-selected.png'});
+    // Reference catalogue: search, focus, separate candidate, original preferred point unchanged.
+    await page.locator('#mapReferenceOpen').click();
+    await page.locator('#mapRefQuery').fill('Zekes Gadgets');
+    await page.locator('#mapRefList').getByText(/Zekes Gadgets/).first().waitFor();
+    await page.locator('#mapRefList').getByRole('button',{name:'На карте',exact:true}).first().click();
+    await page.locator('#mapReferenceBadge').getByText(/Zekes Gadgets/).waitFor();
+    await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-reference.png'});
+    await page.locator('#mapReferenceBadge').getByRole('button',{name:'Скрыть',exact:true}).click();
+    await page.locator('#mapSearch').fill('el-01');
+    await page.locator('#mapList').getByRole('button',{name:'На карте',exact:true}).first().click();
+    await page.locator('#mapSelected').getByRole('button',{name:'Сверить с GTADB',exact:true}).click();
+    await page.locator('#mapRefList').getByText(/Zekes Gadgets/).first().waitFor();
+    page.once('dialog',d=>d.accept());
+    await page.locator('#mapRefList').getByRole('button',{name:'Добавить кандидат',exact:true}).first().click();
+    await page.locator('#mapSelected').getByText(/Кандидат, не основная/).waitFor();
+    await page.locator('#mapList').getByRole('button',{name:'На карте',exact:true}).first().click();
+    assert.match(await page.locator('#mapSelected').innerText(),/X -2596 · Y -3170/);
+    await page.locator('#mapReferenceOpen').click();
+    await page.locator('#mapReferenceDialog details summary').click();
+    await page.locator('#mapRefX').fill('-2596');
+    await page.locator('#mapRefY').fill('-3170');
+    await page.locator('#mapRefJump').click();
+    await page.locator('#mapReferenceBadge').getByText(/Введённая координата/).waitFor();
+    await page.locator('#mapReferenceBadge').getByRole('button',{name:'Скрыть',exact:true}).click();
     // Actual graph/UI route between two known points in the same connected component.
     await page.locator('#mapSearch').fill('el-01');
     await page.locator('#mapList').getByRole('button',{name:'На карте',exact:true}).first().click();
@@ -57,7 +81,32 @@ async function smoke(engine,name,options,offline){
     await page.locator('#mapPinName').fill('CI personal marker');
     await page.locator('#mapPinForm button[type=submit]').click();
     assert.match(await page.locator('#mapSelected h3').innerText(),/CI personal marker/);
-    await page.locator('#map3DOpen').click();await page.locator('#map3DDialog').waitFor({state:'visible'});await page.locator('#map3DClose').click();
+    await page.locator('#map3DOpen').click();
+    await page.locator('#mapTerrainOpen').click();
+    await page.locator('#mapTerrainDialog').waitFor({state:'visible'});
+    const fixture={schema:1,crs:'game-xy-m',rowOrder:'north-to-south',source:'SYNTHETIC TEST ONLY',width:5,height:5,extent:[-8000,-8000,4000,8000],heights:Array.from({length:25},(_,i)=>[0,50,100,50,0][i%5]+[0,100,800,100,0][Math.floor(i/5)])};
+    await page.locator('#terrainFile').setInputFiles({name:'synthetic-dem.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(fixture))});
+    await page.waitForFunction(()=>/Рельеф построен|Не удалось открыть DEM/.test(document.getElementById('terrainStatus').textContent),{},{timeout:20000});
+    const terrainState=await page.locator('#terrainStatus').innerText();
+    if(terrainState.includes('Рельеф построен')){
+      await page.waitForFunction(()=>document.getElementById('terrainCanvas').dataset.rendered==='true',{},{timeout:30000});
+      assert.match(await page.locator('#terrainInfo').innerText(),/32 треугольников/);
+      await page.locator('#terrainYaw').evaluate(e=>{e.value=60;e.dispatchEvent(new Event('input',{bubbles:true}))});
+      await page.locator('#terrainCanvas').screenshot({path:out+'/'+name+'-synthetic-terrain.png'});
+      await page.locator('#terrainClose').click();
+      await page.locator('#map3DOpen').click();await page.locator('#mapTerrainOpen').click();
+      await page.locator('#terrainView').waitFor({state:'visible'});
+      await page.locator('#terrainForget').click();
+      assert.equal(await page.locator('#terrainStatus').innerText(),'Файл не выбран.');
+      console.log(name+': synthetic DEM WebGL rendered');
+    }else{
+      assert.notEqual(engine,chromium,'Chromium must render synthetic terrain: '+terrainState);
+      assert.match(terrainState,/WebGL недоступен/);
+      console.log(name+': WebGL unavailable in CI; explicit 2D fallback verified');
+    }
+    await page.locator('#terrainFile').setInputFiles({name:'invalid-dem.json',mimeType:'application/json',buffer:Buffer.from('{}')});
+    await page.waitForFunction(()=>document.getElementById('terrainStatus').textContent.includes('Неверная сетка DEM'));
+    await page.locator('#terrainClose').click();
     if(offline){
       await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:30000});
       const sw=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return {scope:r.scope,state:r.active?.state,manifest:await (await fetch('./manifest.webmanifest')).json()}});
@@ -82,11 +131,12 @@ async function smoke(engine,name,options,offline){
       await page.locator('#mapSearch').fill('CI personal marker');
       assert.match(await page.locator('#mapList').innerText(),/CI personal marker/);
       const p=await page.evaluate(async()=>{const r=await fetch('./map/gtadb/3/3,10,10.jpg');const b=new Uint8Array(await r.arrayBuffer());return [r.status,b[0],b[1]]});assert.deepEqual(p,[200,255,216]);
+      await page.locator('#mapReferenceOpen').click();await page.locator('#mapRefQuery').fill('Zekes Gadgets');await page.locator('#mapRefList').getByText(/Zekes Gadgets/).first().waitFor();await page.locator('#mapRefClose').click();
       const routeOffline=await page.evaluate(()=>new Promise((resolve,reject)=>{const w=new Worker('./route-worker.js');const t=setTimeout(()=>{w.terminate();reject(Error('offline worker timeout'))},30000);w.onmessage=e=>{clearTimeout(t);w.terminate();resolve(e.data)};w.onerror=e=>{clearTimeout(t);w.terminate();reject(Error(e.message))};w.postMessage({id:42,points:[[-2596,-3170],[-2223,-3188]]})}));assert.equal(routeOffline.legs[0].ok,true);
       await page.locator('#mapViewportBox').screenshot({path:out+'/'+name+'-offline.png'});
     }
     assert.deepEqual(errors,[]);
-    console.log(name+': local tiles, zoom, layer switch, search, road routing, personal marker'+(offline?', active SW and offline reload':'')+' passed');
+    console.log(name+': local tiles, zoom, layer switch, search, reference catalogue and candidate, road routing, personal marker'+(offline?', active SW and offline reload':'')+' passed');
   }finally{await browser.close()}
 }
 (async()=>{await fs.mkdir(out,{recursive:true});
